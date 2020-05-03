@@ -1,4 +1,4 @@
 ## Monday May 4
-* ss
+* Setup github page (1 hr)
 * sss
 * ssd
