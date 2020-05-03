@@ -1,6 +1,9 @@
 Welcome to the Bionic-Arm-Controller wiki!
 
-# Page Links:
+Description: 
+
+## Page Links:
 * Daily Log Book:
-* j
+* Iteration 1: 
+* Misc
 
