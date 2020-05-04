@@ -8,5 +8,5 @@
 Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf
 * LCD Screen (SSD 1306): 0.96" 126x64 OLED screen. Displays to the patient calibration instructions. Communicates with the Arduino via I2C interface. Datasheet: https://components101.com/oled-display-ssd1306
 * Linear Actuator (PQ-12-63-6-R): 6V servo motor with 3 input pins (VCC, GND, PWM). Controlled by the servo controller. Datasheet: https://www.actuonix.com/Actuonix-PQ12-R-micro-linear-servos-for-RC-p/pq12-r.htm
-
+* Power Supply (MB102): Receives 9V power input (VCC2) from battery and converts it to a 5V power output(VCC1). Supplies power to the servo controller. Datasheet: https://hobbyking.com/media/file/403178644X1017066X57.pdf
 # Software
