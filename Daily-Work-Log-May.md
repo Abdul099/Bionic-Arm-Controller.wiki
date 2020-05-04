@@ -3,3 +3,4 @@
 * Drawing the circuit diagram on EasyEDA (2hrs)
 * Hardware Descriptions on wiki (1hr)
 * Learn how to make Arduino libraries (2hrs)
+* Wrote the Calibration Library (2hrs)
