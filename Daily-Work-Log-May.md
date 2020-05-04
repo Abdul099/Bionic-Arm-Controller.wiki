@@ -2,4 +2,4 @@
 * Setup github page (1 hr)
 * Drawing the circuit diagram on EasyEDA (2hrs)
 * Hardware Descriptions on wiki (1hr)
-* 
+* Learn how to make Arduino libraries (2hrs)
