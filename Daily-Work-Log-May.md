@@ -6,6 +6,6 @@
 * Wrote the Calibration Library (2hrs)
 ### Tuesday May 5
 * Wrote a new main code (1hr)
-* Read some of the Brunel open source code (1.5hrs)
+* Read some of the Brunel open source code (2.5hrs)
 * Added user settings library (0.5hr)
 * Software descriptions on wiki (1hr)
