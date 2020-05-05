@@ -11,7 +11,7 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 * Power Supply (MB102): Receives 9V power input (VCC2) from battery and converts it to a 5V power output (VCC1). Supplies power to the servo controller. Datasheet: https://hobbyking.com/media/file/403178644X1017066X57.pdf
 # Software
 ## Dependency Graph (Internal Modules)
-### Modules involced:
+### Modules involved:
 * Bionic_Arm_Controller (main file): Controls the arm (receives EMG input and outputs signals to servo motors) by calling functions from other modules.
 * Arm_Settings: Contains all dynamic parameters that the user can change in the code.
 * Arm_Calibration: Runs the calibration for the arm. Collects samples from both resting and active states of the muscle and determines the signal threshold needed to separate between open and closed hand states. 
