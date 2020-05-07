@@ -15,3 +15,4 @@
 ### Wednesday May 6
 * Tested the new modular code on hardware (2hrs)
 * Wrote the Arm_Servo class and updated software documentation (4hrs)
+* Started working on the Arm_Demo class (1hr)
