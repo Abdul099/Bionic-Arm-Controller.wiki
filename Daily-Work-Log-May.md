@@ -22,3 +22,4 @@
 * Fixed some bugs in the calibration library (1hr)
 * Added the screen library + lots of debugging (3hrs)
 * Integrated the screen library into the calibration code + updated documentation (1hr)
+### Friday May 8
