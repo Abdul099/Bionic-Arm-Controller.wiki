@@ -20,4 +20,5 @@
 * Tested modular code on a new OLED screen (1hr)
 * Finished demo library and updated documentation (2hrs)
 * Fixed some bugs in the calibration library (1hr)
-* Started working on the screen library + debugging (4hrs)
+* Started working on the screen library + debugging (3hrs)
+* Integrate the screen library into the calibration code + update documentation (1hr)
