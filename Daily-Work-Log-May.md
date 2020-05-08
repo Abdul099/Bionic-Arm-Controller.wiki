@@ -21,4 +21,4 @@
 * Finished demo library and updated documentation (2hrs)
 * Fixed some bugs in the calibration library (1hr)
 * Started working on the screen library + debugging (3hrs)
-* Integrate the screen library into the calibration code + update documentation (1hr)
+* Integrated the screen library into the calibration code + updated documentation (1hr)
