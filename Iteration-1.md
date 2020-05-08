@@ -18,3 +18,4 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 * Arm_Calibration: Runs the calibration for the arm. Collects samples from both resting and active states of the muscle and determines the signal threshold needed to separate between open and closed hand states. 
 * Arm_Servo: Handles the direct control of the servos and allows other modules depending on it to call simple methods such as 'open finger' and 'close finger'
 * Arm_Demo: Uses functions from the Arm_Servo library to execute a pre-determined set of maneuvers with the arm.
+* Arm_Screen: Handles display commands to the OLED screen.
