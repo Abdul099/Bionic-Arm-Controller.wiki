@@ -24,4 +24,4 @@
 * Integrated the screen library into the calibration code + updated documentation (1hr)
 ### Friday May 8
 * Troubleshooting with the OLED screen (4hrs)
-* Learn draw io (1hr)
+* Learned how to use Draw.io (1hr)
