@@ -21,7 +21,7 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 * Arm_Screen: Handles display commands to the OLED screen.
 ## Calibration Algorithms
 ### Basic Calibration
-* 1. A certain number of samples is taken for each resting and contracted states. 
-* 2. All sampled values for each state are averaged 
-* 3. A threshold level is chosen in within the range between the 2 averages. This threshold level is arbitrarily located in the 20 percentile of this range.  
+1. A certain number of samples is taken for each resting and contracted states. 
+2. All sampled values for each state are averaged 
+3. A threshold level is chosen in within the range between the 2 averages. This threshold level is arbitrarily located in the 20 percentile of this range.  
 ### Advanced Calibration
