@@ -25,3 +25,7 @@
 ### Friday May 8
 * Troubleshooting with the OLED screen (4hrs)
 * Learned how to use Draw.io (1hr)
+### Monday May 11
+* Fixed the string+value function for the screen library (1.5hrs)
+* Designed the CalibrateAdvanced Algorithm (1hr)
+* Implemented CalibrateAdvanced in the calibration library (1hr)
