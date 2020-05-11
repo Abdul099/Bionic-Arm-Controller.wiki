@@ -29,3 +29,4 @@
 * Fixed the string+value function for the screen library (1.5hrs)
 * Designed the CalibrateAdvanced Algorithm (1hr)
 * Implemented CalibrateAdvanced in the calibration library (1hr)
+* Added Buffer Property to CalibrationAdvanced (0.5hr)
