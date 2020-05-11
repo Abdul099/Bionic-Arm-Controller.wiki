@@ -26,7 +26,12 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 3. A threshold level is chosen in within the range between the 2 averages. This threshold level is arbitrarily located in the 20 percentile of this range.  
 ### Advanced Calibration
 1. Steps 1 and 2 from the previous 'simple calibration' algorithms are followed.
-2. 10 Different candidate values lying within the range of 2 averages are chosen for the threshold.
-3. The user is asked to perform a certain n number of contractions.
-4. Data for those contractions is stored in the 'training data' array
-5. 
+2. 10 Different candidate values lying within the range of 2 averages are chosen for the threshold. (threshs array)
+3. Another array is initialized to store the 'scores' for the candidate thresholds. 
+4. The user is asked to perform a certain n number of contractions.
+5. Data for those contractions is stored in the 'training data' array
+6. For each sample in the training data array trainingData[i] and for each threshold candidate threshs[j], whenever the sample is above a certain candidate threshold, the score for this threshold is incremented.
+7. Starting from the highest candidate threshold, we check its score until we find a score greater than n. In other words, we check for the highest candidate having a minimum score of n. 
+8. This candidate becomes the actual threshold that the function returns. 
+
+Note: It is possible to use some binary search algorithm to obtain more accurate results for the threshold level. We could 
