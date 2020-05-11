@@ -30,7 +30,7 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 3. Another array is initialized to store the 'scores' for the candidate thresholds. 
 4. The user is asked to perform a certain n number of contractions.
 5. Data for those contractions is stored in the 'training data' array
-6. For each sample in the training data array trainingData[i] and for each threshold candidate threshs[j], whenever the sample is above a certain candidate threshold, the score for this threshold is incremented.
+6. For each sample in the training data array trainingData[i] and for each threshold candidate threshs[j], whenever the sample is above a certain candidate threshold, the score for this threshold is incremented. The score can only be incremented at every m samples where m corresponds to a certain buffer window chosen.
 7. Starting from the highest candidate threshold, we check its score until we find a score greater than n. In other words, we check for the highest candidate having a minimum score of n. 
 8. This candidate becomes the actual threshold that the function returns. 
 
