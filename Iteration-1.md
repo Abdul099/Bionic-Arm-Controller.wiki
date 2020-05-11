@@ -34,4 +34,4 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 7. Starting from the highest candidate threshold, we check its score until we find a score greater than n. In other words, we check for the highest candidate having a minimum score of n. 
 8. This candidate becomes the actual threshold that the function returns. 
 
-Note: It is possible to use some binary search algorithm to obtain more accurate results for the threshold level. We could 
+Note: It is possible to use some binary search algorithm to obtain more accurate results for the threshold level. We could have 3 candidate levels (low high middle) and then determine if the candidate lies in low-middle or middle-high range, The function would then be called on that range and the number of calls would repeat until a certain level of precision is achieved.  
