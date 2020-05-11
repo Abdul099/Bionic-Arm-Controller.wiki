@@ -25,3 +25,8 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 2. All sampled values for each state are averaged 
 3. A threshold level is chosen in within the range between the 2 averages. This threshold level is arbitrarily located in the 20 percentile of this range.  
 ### Advanced Calibration
+1. Steps 1 and 2 from the previous 'simple calibration' algorithms are followed.
+2. 10 Different candidate values lying within the range of 2 averages are chosen for the threshold.
+3. The user is asked to perform a certain n number of contractions.
+4. Data for those contractions is stored in the 'training data' array
+5. 
