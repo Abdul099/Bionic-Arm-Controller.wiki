@@ -36,4 +36,5 @@
 ### Tuesday May 12
 * Found and fixed major bug in screen library (2hrs)
 * Wrote extra testing code for demo and screen(0.5hrs)
-* Debugging on CalibrateAdvanced: Fixed malloc issue for Trainingdata (0.5hr)
+* Debugging on CalibrateAdvanced: Fixed malloc issue for Trainingdata (1hr)
+* Testing Demo (1hr)
