@@ -1,5 +1,5 @@
 | Part | Qty | Price (before tax)| Supplier | Del. Date | Link |  
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | OLED Screen | 1 | 22.96(packof2)  | Delivered | Amazon  | https://www.amazon.ca/gp/product/B01HEBIJKK/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1  |
 | Arduino Nano | 1 | 19.29 (pack of 3)  | Amazon | May 15 | https://www.amazon.ca/ArduinoIDE-contr%C3%B4leur-Module-ATmega328P-n%C3%A9cessite/dp/B07W87QH9B/ref=sr_1_13?keywords=arduino+nano&qid=1589253819&s=electronics&sr=1-13 |
 | Myoware Sensor  | 1 | 59.92 | Abra  | same day | https://abra-electronics.com/sensors/sensors-biometrics-en/sen0240-gravity-analog-emg-sensor-by-oymotion.html |
