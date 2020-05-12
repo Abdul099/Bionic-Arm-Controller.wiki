@@ -32,3 +32,4 @@
 * Added Buffer Property to CalibrationAdvanced (0.5hr)
 * Made a BOM for stuff to order (1hr)
 * Meeting with Etienne (0.5hr)
+* Debugging CalibrateAdvanced (2.5hr)
