@@ -30,3 +30,4 @@
 * Designed the CalibrateAdvanced Algorithm (1hr)
 * Implemented CalibrateAdvanced in the calibration library (1hr)
 * Added Buffer Property to CalibrationAdvanced (0.5hr)
+* Made a BOM for stuff to order (1hr)
