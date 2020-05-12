@@ -35,3 +35,4 @@
 * Debugging CalibrateAdvanced (2.5hr)
 ### Tuesday May 12
 * Found and fixed major bug in screen library (2hrs)
+* Wrote extra testing code for demo and screen(0.5hrs)
