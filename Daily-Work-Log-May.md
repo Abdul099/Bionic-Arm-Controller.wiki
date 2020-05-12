@@ -29,10 +29,11 @@
 * Fixed the string+value function for the screen library (1.5hrs)
 * Designed the CalibrateAdvanced Algorithm (1hr)
 * Implemented CalibrateAdvanced in the calibration library (1hr)
-* Added Buffer Property to CalibrationAdvanced (0.5hr)
+* Added Buffer Property to CalibrateAdvanced (0.5hr)
 * Made a BOM for stuff to order (1hr)
 * Meeting with Etienne (0.5hr)
 * Debugging CalibrateAdvanced (2.5hr)
 ### Tuesday May 12
 * Found and fixed major bug in screen library (2hrs)
 * Wrote extra testing code for demo and screen(0.5hrs)
+* Debugging on CalibrateAdvanced: Fixed malloc issue for Trainingdata (0.5hr)
