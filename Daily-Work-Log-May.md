@@ -33,3 +33,5 @@
 * Made a BOM for stuff to order (1hr)
 * Meeting with Etienne (0.5hr)
 * Debugging CalibrateAdvanced (2.5hr)
+### Tuesday May 12
+* Found and fixed major bug in screen library (2hrs)
