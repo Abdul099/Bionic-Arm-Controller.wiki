@@ -39,3 +39,4 @@
 * Debugging on CalibrateAdvanced: Fixed malloc issue for Trainingdata (1hr)
 * Testing Demo (1hr)
 * Meeting (0.5hr)
+* Debugging demo library and adding on to it (2hrs)
