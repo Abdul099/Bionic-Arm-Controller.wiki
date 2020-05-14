@@ -43,4 +43,4 @@
 ### Wednesday May 13
 * Read code from open bionics (2hrs)
 * Meeting with Dr. Cumming (1hr)
-* Research on servo feedback (1hr)
+* Research on servo feedback (2hrs)
