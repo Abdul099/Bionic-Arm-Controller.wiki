@@ -40,3 +40,7 @@
 * Testing Demo (1hr)
 * Meeting (0.5hr)
 * Debugging demo library and adding on to it (2hrs)
+### Wednesday May 13
+* Read code from open bionics (2hrs)
+* Meeting with Dr. Cumming (1hr)
+* Research on servo feedback (1hr)
