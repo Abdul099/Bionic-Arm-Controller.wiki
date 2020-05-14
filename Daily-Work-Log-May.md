@@ -44,3 +44,5 @@
 * Read code from open bionics (2hrs)
 * Meeting with Dr. Cumming (1hr)
 * Research on servo feedback (2hrs)
+### Wednesday May 13
+* Installed the 3rd servo (0.5hr)
