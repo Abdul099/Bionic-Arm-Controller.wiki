@@ -49,6 +49,6 @@
 * Installed the 3rd servo (0.5hr)
 * Tested + Optimized on demo (0.5hr)
 * Debugging on CalibrateAdvanced (3hrs)
-* Worked on increasing memory storage of trainingData from 10 to 40 (1hr)
+* Worked on increasing memory storage capacity of trainingData from 10 to 40 (1hr)
 ### Friday May 15
 * 
