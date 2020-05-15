@@ -48,4 +48,5 @@
 ### Wednesday May 13
 * Installed the 3rd servo (0.5hr)
 * Tested + Optimized on demo (0.5hr)
-* Worked on CalibrateAdvanced (1.5hr)
+* Worked on CalibrateAdvanced (3hrs)
+* 
