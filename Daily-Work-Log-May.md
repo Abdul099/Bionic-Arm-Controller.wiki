@@ -51,4 +51,4 @@
 * Debugging on CalibrateAdvanced (3hrs)
 * Worked on increasing memory storage capacity of trainingData from 10 to 40 (1hr)
 ### Friday May 15
-* 
+* Worked on CalibrateAdvanced (3hrs)
