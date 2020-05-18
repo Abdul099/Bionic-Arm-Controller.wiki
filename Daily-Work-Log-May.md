@@ -52,3 +52,6 @@
 * Worked on increasing memory storage capacity of trainingData from 10 to 40 (1hr)
 ### Friday May 15
 * Worked on CalibrateAdvanced (3hrs)
+### Monday May 18
+* Research on memory efficiency (1hr)
+* Tested a scaled down version for CalibrateAdvanced (1hr)
