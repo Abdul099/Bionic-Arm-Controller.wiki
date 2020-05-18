@@ -55,3 +55,4 @@
 ### Monday May 18
 * Research on memory efficiency (1hr)
 * Tested a scaled down version for CalibrateAdvanced (1hr)
+* 1st Working Version for CalibrateAdvanced done (1hr)
