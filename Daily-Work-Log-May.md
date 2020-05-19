@@ -56,3 +56,4 @@
 * Research on memory efficiency (1hr)
 * Tested a scaled down version for CalibrateAdvanced (1hr)
 * 1st Working Version for CalibrateAdvanced done (1hr)
+* Optimized memory storage to increase the capacity of the trainingData array to 80 (2.5hrs)
