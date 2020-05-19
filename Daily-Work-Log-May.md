@@ -51,9 +51,10 @@
 * Debugging on CalibrateAdvanced (3hrs)
 * Worked on increasing memory storage capacity of trainingData from 10 to 40 (1hr)
 ### Friday May 15
-* Worked on CalibrateAdvanced (3hrs)
+* Worked on CalibrateAdvanced/debugging (3hrs)
 ### Monday May 18
 * Research on memory efficiency (1hr)
 * Tested a scaled down version for CalibrateAdvanced (1hr)
 * 1st Working Version for CalibrateAdvanced done (1hr)
 * Optimized memory storage to increase the capacity of the trainingData array to 80 (2.5hrs)
+* Tested CalibrateAdvanced with EMG (1hr)
