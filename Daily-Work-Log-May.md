@@ -63,5 +63,5 @@
 * Meeting with Etienne (0.5hr)
 * Added false positive feature to calibration (3hrs)
 * Tested new calibration using EMG data (1hr)
-* Tested new calibration using full sketch (1hr)
+* Integration and testing with full  sketch (1.5hrs)
 ### Wednesday May 20
