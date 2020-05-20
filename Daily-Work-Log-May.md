@@ -65,3 +65,6 @@
 * Tested new calibration using EMG data (1hr)
 * Integration and testing with full  sketch (1.5hrs)
 ### Wednesday May 20
+* Testing new EMG electrode (2hrs)
+* Meeting (0.5hr)
+
