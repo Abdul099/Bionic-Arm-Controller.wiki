@@ -59,3 +59,9 @@
 * Optimized memory storage to increase the capacity of the trainingData array to 80 (2.5hrs)
 * Tested CalibrateAdvanced with EMG (1.5hr)
 * Cleaned up the code (0.5hr)
+### Tuesday May 19
+* Meeting with Etienne (0.5hr)
+* Added false positive feature to calibration (3hrs)
+* Tested new calibration using EMG data (1hr)
+* Tested new calibration using full sketch (1hr)
+### Wednesday May 20
