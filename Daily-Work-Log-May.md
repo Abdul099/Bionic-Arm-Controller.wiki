@@ -65,7 +65,9 @@
 * Tested new calibration using EMG data (1hr)
 * Integration and testing with full  sketch (1.5hrs)
 ### Wednesday May 20
-* Testing new EMG electrode (2hrs)
+* Testing new EMG electrode (3.5hrs)
 * Meeting (0.5hr)
 * Worked on open and close state in main sketch (1hr)
 * Changed averagemax to peak (1hr)
+### Thursday May 21
+* Read a paper on EMG-controlled prosthetics (1hr)
