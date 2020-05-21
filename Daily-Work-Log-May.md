@@ -67,4 +67,5 @@
 ### Wednesday May 20
 * Testing new EMG electrode (2hrs)
 * Meeting (0.5hr)
-
+* Worked on open and close state in main sketch (1hr)
+* Changed averagemax to peak (1hr)
