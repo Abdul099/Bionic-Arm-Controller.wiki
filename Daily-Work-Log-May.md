@@ -74,3 +74,4 @@
 * Trying the new EMG dry electrode sensor (2hrs)
 ### Friday May 22
 * Memory optimization (1hr)
+* Added a 2nd threshold to open a closed hand (1.5hrs)
