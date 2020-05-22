@@ -73,3 +73,4 @@
 * Read a paper on EMG-controlled prosthetics (1hr)
 * Trying the new EMG dry electrode sensor (2hrs)
 ### Friday May 22
+* Memory optimization (1hr)
