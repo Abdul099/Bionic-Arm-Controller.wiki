@@ -71,3 +71,4 @@
 * Changed averagemax to peak (1hr)
 ### Thursday May 21
 * Read a paper on EMG-controlled prosthetics (1hr)
+* Trying the new EMG dry electrode sensor (1hr)
