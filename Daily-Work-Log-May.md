@@ -77,3 +77,6 @@
 * Added a 2nd threshold to open a closed hand (1.5hrs)
 * Wrote the Sampler library (2hrs)
 * Changed and tested the main controller code (1hr)
+### Monday May 25
+* General code review (1.5hrs)
+* Improving delay and value selection of the open-back threshold (1.5hrs)
