@@ -80,3 +80,4 @@
 ### Monday May 25
 * General code review (1.5hrs)
 * Improving delay and value selection of the open-back threshold (1.5hrs)
+* Updated both hardware and software documentation (2hrs)
