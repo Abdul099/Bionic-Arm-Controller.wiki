@@ -81,3 +81,4 @@
 * General code review (1.5hrs)
 * Improving delay and value selection of the open-back threshold (1.5hrs)
 * Updated both hardware and software documentation (2hrs)
+* Tried the current sensor hardware on a resistor circuit (1.5hr)
