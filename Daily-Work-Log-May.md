@@ -83,3 +83,5 @@
 * Updated both hardware and software documentation (2hrs)
 * Tried the current sensor hardware on a resistor circuit (1.5hr)
 * Added the calibration score feature for CalibrateAdvanced (1hr)
+### Tuesday May 26
+* Added 4th servo to sketch (1hr)
