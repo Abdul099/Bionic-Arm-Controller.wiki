@@ -28,9 +28,9 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 ### Advanced Calibration
 1. Steps 1 and 2 from the previous 'simple calibration' algorithms are followed.
 2. 10 Different candidate values lying within the range of 2 averages are chosen for the threshold. (threshs array)
-3. Another array is initialized to store the 'scores' for the candidate thresholds. 
-4. The user is asked to perform a certain n number of contractions.
-5. Data for those contractions is stored in the 'training data' array
+3. Information for each candidate is stored in a struct that contains: a) The threshold value of the candidate b) The number of true positives it achieves (initialized to zero) and c) the number of false positives it achieves (also initialized at zero). An array of 10 structs is constructed to store all the information regarding the 10 candidates. 
+4. The user is asked to perform 10 repetitive intervals of single contraction followed by a short relaxation time. 
+5. During each of the single contraction phases, the user must perform atleast one contraction and all the data sampled during that interval are stored in the 'trainingData' array. 
 6. For each sample in the training data array trainingData[i] and for each threshold candidate threshs[j], whenever the sample is above a certain candidate threshold, the score for this threshold is incremented. The score can only be incremented at every m samples where m corresponds to a certain buffer window chosen.
 7. Starting from the highest candidate threshold, we check its score until we find a score greater than n. In other words, we check for the highest candidate having a minimum score of n. 
 8. This candidate becomes the actual threshold that the function returns. 
