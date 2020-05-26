@@ -19,6 +19,7 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 * Arm_Servo: Handles the direct control of the servos and allows other modules depending on it to call simple methods such as 'open finger' and 'close finger'
 * Arm_Demo: Uses functions from the Arm_Servo library to execute a pre-determined set of maneuvers with the arm.
 * Arm_Screen: Handles display commands to the OLED screen.
+* Arm_Sampler: Collects an EMG sample from the analog pin and outputs a close or open command. 
 ## Calibration Algorithms
 ### Basic Calibration
 1. A certain number of samples is taken for each resting and contracted states. 
