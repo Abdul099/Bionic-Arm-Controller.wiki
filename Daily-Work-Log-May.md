@@ -85,3 +85,4 @@
 * Added the calibration score feature for CalibrateAdvanced (1hr)
 ### Tuesday May 26
 * Added 4th servo to sketch (1hr)
+* Initial Testing (1hr)
