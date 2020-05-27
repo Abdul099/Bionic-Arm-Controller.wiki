@@ -86,3 +86,6 @@
 ### Tuesday May 26
 * Added 4th servo to sketch (1hr)
 * Initial Testing (1hr)
+* Tried a new way to optimize memory which ended up in failure (2hrs)
+### Wednesday May 27
+* 
