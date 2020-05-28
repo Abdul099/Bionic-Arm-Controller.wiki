@@ -49,4 +49,7 @@ Note: It might be possible to use some binary search algorithm to obtain more ac
 6. Glass Cup Test: A glass cup is moved from 2 points 30 cm apart. Out of 10 trials, the number of successful trials is counted.
 7. Apple Test: An apple is moved between 2 points that are 30 cm apart. Out of 10 trials, the number of successful moves is counted. 
 ## Test outcomes
-Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle
+Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle.
+| Test | Trial 1 | Trial 2| Trial 3 |
+| ------------- | ------------- | ------------- | ------------- | 
+| OLED Screen | 1 | 22.96(packof2)  | Delivered |
