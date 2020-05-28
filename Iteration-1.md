@@ -50,7 +50,7 @@ Note: It might be possible to use some binary search algorithm to obtain more ac
 7. Apple Test: An apple is moved between 2 points that are 30 cm apart. Out of 10 trials, the number of successful moves is counted. 
 ## Test outcomes
 Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle.
-| Test | Trial 1 | Trial 2| Trial 3 |
+| Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
 | Resting Hand False Positives | 0 |   |  |
 | Moving Elbow False Positives | 1 |   |  |
