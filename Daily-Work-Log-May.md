@@ -88,4 +88,6 @@
 * Initial Testing (1hr)
 * Tried a new way to optimize memory which ended up in failure (2hrs)
 ### Wednesday May 27
-* 
+* Memory optimization with Flash (1hr)
+* Research on string library in arduino (2hrs)
+* Meeting with Etienne (0.5hr)
