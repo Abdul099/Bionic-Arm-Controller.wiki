@@ -91,3 +91,4 @@
 * Memory optimization with Flash (1hr)
 * Research on string library in arduino (2hrs)
 * Meeting with Etienne (0.5hr)
+* Replaced all strings with char[] in the screen library (1hr)
