@@ -41,12 +41,12 @@ Note: It might be possible to use some binary search algorithm to obtain more ac
 
 # Testing
 ## List of Tests Conducted
-1. Resting hand false positives: The arm is placed in a resting position 
-2. Moving elbow false positives:
-3. Hand Tapping false positives:
-4. 10 contractions:
-5. 10 contractions with 10 second hold:
-6. Glass cup Test:
-7. Apple Test:
+1. Resting hand false positives: The arm is placed in a resting position for 1 minute and the number of times the hand contracts is counted as false positives. 
+2. Moving elbow false positives: The arm is still in resting state but the elbow is gently moving for 1 minute. The number of false contractions is also counted.
+3. Hand Tapping false positives: The arm is in resting state for 1 minute and is tapped by the other arm. False positives are counted.
+4. 10 contractions: 10 successive contractions are made. The number of successful contractions is counted (correct open response and close response)
+5. 10 contractions with 10 second hold: 10 contractions are made with a 10 second hold during the closed hand position. The number of trials where the hand stays closed is counted. 
+6. Glass cup Test: A glass cup is moved from 2 points 30 cm apart. Out of 10 trials, the number of successful trials is counted.
+7. Apple Test: An apple is moved between 2 points that are 30 cm apart. Out of 10 trials, the number of successful moves is counted. 
 ## Test outcomes
 Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle
