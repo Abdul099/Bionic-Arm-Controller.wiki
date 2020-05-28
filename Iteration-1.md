@@ -38,3 +38,15 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 10. Another threshold level is chosen to be slightly above the average minimum baseline. This level is used when opening the arm from a closed state. 
 
 Note: It might be possible to use some binary search algorithm to obtain more accurate results for the threshold level. We could have 3 candidate levels (low high middle) and then determine if the candidate lies in low-middle or middle-high range, The function would then be called on that range and the number of calls would repeat until a certain level of precision is achieved.  
+
+# Testing
+## List of Tests Conducted
+1. Resting hand false positives: The arm is placed in a resting position 
+2. Moving elbow false positives:
+3. Hand Tapping false positives:
+4. 10 contractions:
+5. 10 contractions with 10 second hold:
+6. Glass cup Test:
+7. Apple Test:
+## Test outcomes
+Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle
