@@ -97,4 +97,4 @@
 ### Thursday May 28
 * Various Testing on 1st iteration (4hrs)
 * Minor changes in calibration (1hr)
-* Meeting 
+* Meeting (1.5hrs)
