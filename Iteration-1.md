@@ -48,6 +48,7 @@ Note: It might be possible to use some binary search algorithm to obtain more ac
 5. 10 Contractions with 10 Second Hold: 10 contractions are made with a 10 second hold during the closed hand position. The number of trials where the hand stays closed is counted. 
 6. Glass Cup Test: A glass cup is moved from 2 points 30 cm apart. Out of 10 trials, the number of successful trials is counted.
 7. Apple Test: An apple is moved between 2 points that are 30 cm apart. Out of 10 trials, the number of successful moves is counted. 
+8. Dexterity test: 
 ## Test outcomes
 Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle.
 | Test | Round 1 | Round 2| Round 3 |
@@ -59,3 +60,4 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was 
 | 10 Contractions with hold | 10/10 |   |  |
 | Glass Cup Test | 3/10 |   |  |
 | Apple Test | 5/10 |   |  |
+| Dexterity Test | |   |  |
