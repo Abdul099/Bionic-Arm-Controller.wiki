@@ -95,3 +95,6 @@
 * Tested latest verion of code with hardware (1hr)
 * Added the refine baseline feature to calibration (1hr)
 ### Thursday May 28
+* Various Testing on 1st iteration (4hrs)
+* Minor changes in calibration (1hr)
+* Meeting 
