@@ -93,5 +93,5 @@
 * Meeting with Etienne (0.5hr)
 * Replaced all strings with char[] in the screen library (1hr)
 * Tested latest verion of code with hardware (1hr)
-* 
+* Added the refine baseline feature to calibration (1hr)
 ### Thursday May 28
