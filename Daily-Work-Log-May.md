@@ -98,3 +98,4 @@
 * Various Testing on 1st iteration (4hrs)
 * Minor changes in calibration (1hr)
 * Meeting (1.5hrs)
+* Fixed Demo library (1hr)
