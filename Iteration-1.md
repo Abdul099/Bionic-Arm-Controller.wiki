@@ -60,3 +60,5 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was 
 | 10 Contractions with hold | 10/10 | 8/10  | 10/10 |
 | Glass Cup Test | 3/10 |  2/10 | 2/10 |
 | Apple Test | 5/10 | 7/10 | 9/10 |
+
+# Design Limitations
