@@ -53,10 +53,10 @@ Note: It might be possible to use some binary search algorithm to obtain more ac
 Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle.
 | Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
-| Resting Hand False Positives |    0  | 0  |  |
-| Moving Elbow False Positives |    1  |  1 |  |
-| Tapping Hand False Positives |    0  |  1 |  |
-| 10 Contractions | 10/10 |  10/10 |  |
-| 10 Contractions with hold | 10/10 | 8/10  |  |
-| Glass Cup Test | 3/10 |  2/10 |  |
-| Apple Test | 5/10 | 7/10  |  |
+| Resting Hand False Positives |    0  | 0  | 0 |
+| Moving Elbow False Positives |    1  |  1 | 0 |
+| Tapping Hand False Positives |    0  |  1 | 0 |
+| 10 Contractions | 10/10 |  10/10 | 10/10 |
+| 10 Contractions with hold | 10/10 | 8/10  | 10/10 |
+| Glass Cup Test | 3/10 |  2/10 | 2/10 |
+| Apple Test | 5/10 | 7/10  | 8/10 |
