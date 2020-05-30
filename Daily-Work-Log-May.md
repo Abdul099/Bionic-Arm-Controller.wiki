@@ -99,3 +99,7 @@
 * Minor changes in calibration (1hr)
 * Meeting (1.5hrs)
 * Fixed Demo library (1hr)
+## Friday May 29
+* Further Testing and Documentation (2hrs)
+* Testing on other people (1hr)
+* Delivered arm to Mario (1hr)
