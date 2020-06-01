@@ -70,6 +70,8 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was 
 * Internal friction between the chords is a possible source of inefficiency and must thus be mitigated in future iterations. 
 * The arm is incapable of performing fine motor tasks due to the a) The lack of a firm grip b) Low degrees of freedom (only 4) c) Simple control control due to low quality input (only 1 channel), which further reduces variability of motion among those degrees of freedom. 
 ### Electronics and Control System
-* An acceptable rate of false movements was observed, which means that the calibration algorithm is successful in determining the threshold value for the incoming EMG signal. 
+* An acceptable rate of false movements was observed, which means that the calibration algorithm is successful in determining the threshold values for the incoming EMG signal. 
 * The input information obtained from the a single EMG signal was well exploited. In other words, the signal is used to a high degree of its potential to yield reliable information used to regulate the output.  
 * The servo motors experienced occasional jamming, which is when lower voltages are supplied (at around 5.5V). For further iterations, it will be best to consider other options for servo motors as well as a steady voltage power supply (could involve step down regulation). 
+* Electronic Hardware took up a considerable amount of space, more compact layouts must be designed for future iterations, which includes soldering. 
+* Limited function (only open-close) arises from the fact that input information comes only from 1 emg channel. Future iterations must rely on multiple channels to get a more fine input, which can map into a wider spectrum of outputs. 
