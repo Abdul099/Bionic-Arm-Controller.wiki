@@ -68,7 +68,8 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was 
 * The surface lacks the friction needed to provide a reliable grip. This is manifested in the results obtained for the glass cup test, where enough friction is a critical factor in order to pass the test successfully. 
 * The index finger was not moving according to its potential range of motion. This range of motion could be extended through modifying the chord and springs of the mechanical system.
 * Internal friction between the chords is a possible source of inefficiency and must thus be mitigated in future iterations. 
-* The arm is incapable of performing fine motor tasks due to the a) The lack of a firm grip b) Low degrees of freedom (only 5) c) Simple control 
+* The arm is incapable of performing fine motor tasks due to the a) The lack of a firm grip b) Low degrees of freedom (only 4) c) Simple control control due to low quality input (only 1 channel), which further reduces variability of motion among those degrees of freedom. 
 ### Electronics and Control System
-* The input information obtained from the a single EMG signal was well exploited. In other words, the signal is used to 
-* The servo motors experienced occasional jamming, which is when lower voltages are supplied (aroun 5.5V). For further iterations, it will be best to consider other options for servo motors as well as 
+* An acceptable rate of false movements was observed, which means that the calibration algorithm is successful in determining the threshold value for the incoming EMG signal. 
+* The input information obtained from the a single EMG signal was well exploited. In other words, the signal is used to a high degree of its potential to yield reliable information used to regulate the output.  
+* The servo motors experienced occasional jamming, which is when lower voltages are supplied (at around 5.5V). For further iterations, it will be best to consider other options for servo motors as well as a steady voltage power supply (could involve step down regulation). 
