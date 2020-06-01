@@ -50,7 +50,7 @@ Note: It might be possible to use some binary search algorithm to obtain more ac
 7. Apple Test: An apple is moved between 2 points that are 30 cm apart. Out of 10 trials, the number of successful moves is counted. 
 8. Dexterity test: 
 ## Test outcomes
-Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the XXX muscle.
+Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the Flexor Carpi Ulnaris muscle.
 | Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
 | Resting Hand False Positives |    0  | 0  | 0 |
@@ -61,7 +61,14 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was 
 | Glass Cup Test | 3/10 |  2/10 | 2/10 |
 | Apple Test | 5/10 | 7/10 | 9/10 |
 
-# Design Limitations
+# Final Evaluation and Design Limitations
 ### Mechanical System
-
-### Control System
+* The Fingers are able to successfully contract when provided the appropriate actuation 
+* The arm provided the sufficient grip force needed to hold the apple and the glass cup, even though the cup was not successfully lifted at most instances due to the lack of friction. 
+* The surface lacks the friction needed to provide a reliable grip. This is manifested in the results obtained for the glass cup test, where enough friction is a critical factor in order to pass the test successfully. 
+* The index finger was not moving according to its potential range of motion. This range of motion could be extended through modifying the chord and springs of the mechanical system.
+* Internal friction between the chords is a possible source of inefficiency and must thus be mitigated in future iterations. 
+* The arm is incapable of performing fine motor tasks due to the a) The lack of a firm grip b) Low degrees of freedom (only 5) c) Simple control 
+### Electronics and Control System
+* The input information obtained from the a single EMG signal was well exploited. In other words, the signal is used to 
+* The servo motors experienced occasional jamming, which is when lower voltages are supplied (aroun 5.5V). For further iterations, it will be best to consider other options for servo motors as well as 
