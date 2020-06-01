@@ -62,3 +62,6 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was 
 | Apple Test | 5/10 | 7/10 | 9/10 |
 
 # Design Limitations
+### Mechanical System
+
+### Control System
