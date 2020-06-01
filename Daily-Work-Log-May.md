@@ -103,3 +103,4 @@
 * Further Testing and Documentation (2hrs)
 * Testing on other people (1hr)
 * Delivered arm to Mario (1hr)
+* Updated documentation (1hr)
