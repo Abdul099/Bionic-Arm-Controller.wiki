@@ -1,3 +1,3 @@
 ### Monday June 1
-* Research on Servos and Control (3hrs)
+* Research on Servos and Control (4hrs)
 * Meeting with Mario and Etienne (1.5hr)
