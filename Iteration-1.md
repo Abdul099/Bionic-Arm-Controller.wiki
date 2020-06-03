@@ -1,3 +1,5 @@
+### Date Launched: May 4, 2020
+### Day Ended: June 2, 2020
 # Hardware
 ## Circuit Schematic
 ![image](https://user-images.githubusercontent.com/46327849/82850963-47013580-9ecc-11ea-8b64-bf44e1a7fecc.png)
