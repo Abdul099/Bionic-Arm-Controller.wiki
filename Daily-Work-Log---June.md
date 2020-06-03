@@ -1,3 +1,7 @@
 ### Monday June 1
 * Research on Servos and Control (4hrs)
 * Meeting with Mario and Etienne (1.5hr)
+### Wednesday June 3 
+* Sprint Planning for the 2nd Iteration (0.5hr)
+* Added 2nd Channel (2hrs)
+* Added 5th Servo (1hr)
