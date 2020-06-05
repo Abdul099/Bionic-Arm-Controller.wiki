@@ -9,3 +9,7 @@
 ### Thursday June 4
 * Tried the glass cup test with previous iteration (0.5hr)
 * Learned some basics in Altium PCB design software (1hr)
+### Friday June 5
+* Tested the new dry electrode EMG sensor and got it working (1hr)
+* Research on LIPO batteries (1hr)
+* Meeting (1hr)
