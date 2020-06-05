@@ -8,3 +8,4 @@
 * General Research (2hrs)
 ### Thursday June 4
 * Tried the glass cup test with previous iteration (0.5hr)
+* Learned some basics in Altium PCB design software (1hr)
