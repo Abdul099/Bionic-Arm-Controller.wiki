@@ -5,3 +5,6 @@
 * Sprint Planning for the 2nd Iteration (0.5hr)
 * Added 2nd Channel (2hrs)
 * Added 5th Servo (1hr)
+* General Research (2hrs)
+### Thursday June 4
+* Tried the glass cup test with previous iteration (0.5hr)
