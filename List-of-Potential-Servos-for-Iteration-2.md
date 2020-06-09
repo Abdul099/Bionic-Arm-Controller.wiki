@@ -17,4 +17,4 @@
 | HS-225MG |4.8 |32 x 17 x 31 | 25.99 | https://www.robotshop.com/en/hs-225mg-high-performance-mini-servo.html|  
 | FS5103R Continuous Rotation |3.0 |41 x 20 x 38 | 7.50 | https://www.robotshop.com/en/fs5103r-continuous-servo-motor.html|  
 | HS-55 |1.3 |23 x 12 x 24 | 11.49 |https://www.robotshop.com/en/hitec-hs-55-micro-servo-motor.html|
-| HS-55 |1.3 |23 x 12 x 24 | 11.49 |https://www.robotshop.com/en/hitec-hs-55-micro-servo-motor.html|
+| HS-5055MG |1.5 |23 x 11 x 24 | 19.99 |https://www.robotshop.com/en/hs-5055mg-metal-gear-micro-servo-motor.html|
