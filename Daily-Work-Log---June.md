@@ -15,3 +15,4 @@
 * Meeting (1hr)
 * Further Testing with new EMG sensor (1hr)
 * General Research (1hr)
+### Monday June 8
