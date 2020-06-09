@@ -1,3 +1,3 @@
-| Servo | Torque | Dimensions | Price | Link |  
+| Servo | Torque(Kg.cm) | Dimensions(mm) | Price | Link |  
 | ------------- |------------- | ------------- | ------------- | ------------- | 
-| OLED Screen | 1 | 22.96(packof2)  | Amazon  | 
+| Hitec HS-422 | 4.1 | 41 x 20 x 37  | https://www.robotshop.com/en/hitec-hs-422-servo-motor.html | 
