@@ -4,4 +4,9 @@
 | HS-45HB | 1.2 |23 x 9 x 22 | 14.55 | https://www.robotshop.com/en/hs-45hb-micro-servo-motor.html| 
 | HS-53 Feather|1.5 | 22 x 11 x 22| 8.99 |https://www.robotshop.com/en/hs-53-feather-nylon-gear-servo-motor.html | 
 | FS90R CONTINOUS ROTATION |1.5| 23 x 12 x 22 | 4.98 | https://www.robotshop.com/en/9g-continuous-rotation-micro-servo.html|
-|HSB-9380TH Ultra Torque|34.0|40 x 20 x 38|179.99|https://www.robotshop.com/en/hsb-9380th-ultra-torque-brushless-servo.html|  
+|HSB-9380TH Ultra Torque|34.0|40 x 20 x 38|179.99|https://www.robotshop.com/en/hsb-9380th-ultra-torque-brushless-servo.html|
+|HSR-2645CRH Continuous Rotation|12.0|40 x 13 x 37|33.99|https://www.robotshop.com/en/hsr-2645crh-continuous-rotation-digital-robot-servo.html|  
+|Hitec HS-65HB|2.2|23 x 11 x 24|21.99|https://www.robotshop.com/en/hitec-hs-65hb-mighty-karbonite-feather-micro-servo-motor.html|
+|TowerPro MG958|14.0|40 x 20 x 39|18.90|https://www.robotshop.com/en/towerpro-mg958-metal-gear-high-torque-servo-motor.html|
+| HS-81 | 2.6 |30 x 12 x 30 | 12.95 | https://www.robotshop.com/en/hitec-hs81-servo.html| 
+| HS-485HB | 6.4 |40 x 20 x 38 | 17.99 | https://www.robotshop.com/en/hitec-hs-485hb-servo-motor.html| 
