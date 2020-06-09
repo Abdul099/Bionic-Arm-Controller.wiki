@@ -10,3 +10,5 @@
 |TowerPro MG958|14.0|40 x 20 x 39|18.90|https://www.robotshop.com/en/towerpro-mg958-metal-gear-high-torque-servo-motor.html|
 | HS-81 | 2.6 |30 x 12 x 30 | 12.95 | https://www.robotshop.com/en/hitec-hs81-servo.html| 
 | HS-485HB | 6.4 |40 x 20 x 38 | 17.99 | https://www.robotshop.com/en/hitec-hs-485hb-servo-motor.html| 
+|EzRobot Continuous Rotation|6.5|40 x 35 x 20|14.99|https://www.robotshop.com/en/ezrobot-continuous-rotation-hdd-servo.html|
+| HS-485HB | 6.4 |40 x 20 x 38 | 17.99 | https://www.robotshop.com/en/hitec-hs-485hb-servo-motor.html|  
