@@ -11,4 +11,5 @@
 | HS-81 | 2.6 |30 x 12 x 30 | 12.95 | https://www.robotshop.com/en/hitec-hs81-servo.html| 
 | HS-485HB | 6.4 |40 x 20 x 38 | 17.99 | https://www.robotshop.com/en/hitec-hs-485hb-servo-motor.html| 
 |EzRobot Continuous Rotation|6.5|40 x 35 x 20|14.99|https://www.robotshop.com/en/ezrobot-continuous-rotation-hdd-servo.html|
-| HS-485HB | 6.4 |40 x 20 x 38 | 17.99 | https://www.robotshop.com/en/hitec-hs-485hb-servo-motor.html|  
+| FS0005 |1.0 |21 x 12 x 21 | 3.99 | https://www.robotshop.com/en/micro-analog-servo-fs0005.html|
+| HS-85MG |3.5 |29 x 13 x 30 | 29.99 | https://www.robotshop.com/en/hitec-hs-85mg-servo-motor.html|    
