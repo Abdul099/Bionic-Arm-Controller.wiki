@@ -13,3 +13,5 @@
 * Tested the new dry electrode EMG sensor and got it working (1hr)
 * Research on LIPO batteries (1hr)
 * Meeting (1hr)
+* Further Testing with new EMG sensor (1hr)
+* General Research (1hr)
