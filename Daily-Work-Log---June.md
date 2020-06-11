@@ -18,3 +18,10 @@
 ### Monday June 8
 * In-depth Research on Servos (4hrs)
 ### Tuesday June 9
+* Finished research on servos (1hr)
+* Started working on sketch for dry electrode EMG (3hrs)
+### Wednesday June 10
+* Literature survey on EMG signals (1hr)
+* Meetings (2hrs)
+* Finished first sketch for dry electrode EMG testing (1hr)
+* Experimented with FFT and Filter libraries for Arduino (2hrs)
