@@ -25,7 +25,7 @@
 * Meetings (2hrs)
 * Finished first sketch for dry electrode EMG testing (1hr)
 * Experimented with FFT and Filter libraries for Arduino (2hrs)
-Saturday June 13
+### Saturday June 13
 * Further development on new EMG sampling (4hrs)
-Monday June 15
+### Monday June 15
 * Reading and understanding EMGFilters.h library 
