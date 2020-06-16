@@ -31,4 +31,5 @@
 * Reading and understanding EMGFilters.h library (2hrs)
 * Further development on existing sketch for dry emg (3hrs)
 * Matlab analysis for emg sample (1hr)
-##
+### Tuesday June 16
+* 
