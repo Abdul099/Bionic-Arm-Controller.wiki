@@ -29,4 +29,6 @@
 * Further development on new EMG sampling (4hrs)
 ### Monday June 15
 * Reading and understanding EMGFilters.h library (2hrs)
-* Further development on existing sketch for dry emg (4hrs)
+* Further development on existing sketch for dry emg (3hrs)
+* Matlab analysis for emg sample (1hr)
+##
