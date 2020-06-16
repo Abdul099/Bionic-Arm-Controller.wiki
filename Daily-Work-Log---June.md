@@ -32,4 +32,4 @@
 * Further development on existing sketch for dry emg (3hrs)
 * Matlab analysis for emg sample (1hr)
 ### Tuesday June 16
-* 
+* Finalized ino sketch for dry electrode (2hrs)
