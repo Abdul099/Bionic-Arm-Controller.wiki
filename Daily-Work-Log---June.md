@@ -35,3 +35,4 @@
 * Finalized ino sketch for dry electrode (2hrs)
 * Worked on CalibrateDry for dry electrode emg (3hrs)
 * Meeting (1hr)
+* Started modifying the sampler library for dry electrode (1hr)
