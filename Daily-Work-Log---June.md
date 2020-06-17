@@ -33,3 +33,5 @@
 * Matlab analysis for emg sample (1hr)
 ### Tuesday June 16
 * Finalized ino sketch for dry electrode (2hrs)
+* Worked on CalibrateDry for dry electrode emg (3hrs)
+* Meeting (1hr)
