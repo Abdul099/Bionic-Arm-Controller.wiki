@@ -36,3 +36,6 @@
 * Worked on CalibrateDry for dry electrode emg (3hrs)
 * Meeting (1hr)
 * Started modifying the sampler library for dry electrode (1hr)
+### Thursday June 18
+* Pickedup 3d printer + Assembly (2hrs)
+* Stareted Debugging DryCalibration (2hrs)
