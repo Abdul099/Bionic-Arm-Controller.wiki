@@ -39,3 +39,5 @@
 ### Thursday June 18
 * Pickedup 3d printer + Assembly (2hrs)
 * Stareted Debugging DryCalibration (2hrs)
+### Friday June 19
+* Rewrote some functions in sampler (1hr)
