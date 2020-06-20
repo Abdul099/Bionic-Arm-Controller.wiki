@@ -41,3 +41,4 @@
 * Stareted Debugging DryCalibration (2hrs)
 ### Friday June 19
 * Rewrote some functions in sampler (1hr)
+* Meeting (1hr)
