@@ -42,3 +42,6 @@
 ### Friday June 19
 * Rewrote some functions in sampler (1hr)
 * Meeting (1hr)
+### Monday June 22
+* Completed and Tested a basic version of dryCalibrate (2hrs)
+* Added LED_DEBUG_MODE (1hr)
