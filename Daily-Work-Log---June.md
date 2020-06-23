@@ -46,3 +46,5 @@
 * Completed and Tested a basic version of dryCalibrate (2hrs)
 * Added LED_DEBUG_MODE (1hr)
 * Memory optimization on moving average (2hrs)
+### Tuesday June 23
+* Worked with moving average buffer (2hrs)
