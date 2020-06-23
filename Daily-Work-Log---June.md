@@ -48,3 +48,4 @@
 * Memory optimization on moving average (2hrs)
 ### Tuesday June 23
 * Worked with moving average buffer (2hrs)
+* Integration of average buffer in sampler (2hrs)
