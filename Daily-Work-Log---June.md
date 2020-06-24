@@ -51,3 +51,4 @@
 * Integration of average buffer in sampler (2hrs)
 * Meeting (0.5hr)
 * Further improvement on sampler (1hr)
+* Research on Gravity EMG Hardware (0.5hr)
