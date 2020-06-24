@@ -49,3 +49,4 @@
 ### Tuesday June 23
 * Worked with moving average buffer (2hrs)
 * Integration of average buffer in sampler (2hrs)
+* Meeting (0.5hr)
