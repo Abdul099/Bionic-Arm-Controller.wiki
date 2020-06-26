@@ -55,5 +55,6 @@
 ### Thursday June 25 
 * Debugged Sampler (3hrs)
 * Started adding holds (1hr)
+* Meeting (0.5hr)
 ### Friday June 26
 * Completed holds for sampelr (2hrs)
