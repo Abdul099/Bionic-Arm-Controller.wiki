@@ -53,4 +53,7 @@
 * Further improvement on sampler (1hr)
 * Research on Gravity EMG Hardware (0.5hr)
 ### Thursday June 25 
-* Debugged Sampler (2hrs)
+* Debugged Sampler (3hrs)
+* Started adding holds (1hr)
+### Friday June 26
+* Completed holds for sampelr (2hrs)
