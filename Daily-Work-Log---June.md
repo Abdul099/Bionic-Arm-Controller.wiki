@@ -61,3 +61,5 @@
 ### Monday June 29
 * Worked on peak-driven control (4hrs)
 *Meeting (0.5hr)
+### Tuesday June 30
+* 
