@@ -59,7 +59,7 @@
 ### Friday June 26
 * Completed holds for sampelr (2hrs)
 ### Monday June 29
-* Worked on peak-driven control (4hrs)
+* Worked on peak-driven control (2.5hrs)
 *Meeting (0.5hr)
 ### Tuesday June 30
 * 
