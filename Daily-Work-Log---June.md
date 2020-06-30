@@ -62,4 +62,5 @@
 * Worked on peak-driven control (2.5hrs)
 *Meeting (0.5hr)
 ### Tuesday June 30
+* Finished peak-driven control with hold (2hrs)
 * 
