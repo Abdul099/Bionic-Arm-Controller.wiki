@@ -63,4 +63,6 @@
 *Meeting (0.5hr)
 ### Tuesday June 30
 * Finished peak-driven control with hold (2hrs)
-* Research on LiPo battery and nano expansion pack (1hr)
+* Research on LiPo battery and nano expansion pack (2hrs)
+* Meeting(0.5hr)
+* Testing for new control sketch (1hr)
