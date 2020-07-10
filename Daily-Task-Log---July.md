@@ -10,3 +10,8 @@
 * Started working on circuit board (4hrs)
 ### Wednesday July 8, 2020
 * Finished work on circuit board (6hrs)
+### Thursday July 9, 2020
+* Tested circuit board with nano --> I2C communication fails (1hr)
+* Desoldering the nano circuit board (3hrs)
+* Soldering a new board with arduino mini (4hrs)
+* Testing the new board--> both shield and screen work (0.5hr)
