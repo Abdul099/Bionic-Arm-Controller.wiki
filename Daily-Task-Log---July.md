@@ -18,3 +18,5 @@
 ### Friday July 10, 2020
 * Added EMG sensor to circuit board + fixed loose components (1hr)
 * Meeting (0.5hr)
+* Full system Testing (1hr)
+* Debugging with software (1hr)
