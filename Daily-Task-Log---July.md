@@ -15,3 +15,5 @@
 * Desoldering the nano circuit board (3hrs)
 * Soldering a new board with arduino mini (4hrs)
 * Testing the new board--> both shield and screen work (0.5hr)
+### Friday July 10, 2020
+* 
