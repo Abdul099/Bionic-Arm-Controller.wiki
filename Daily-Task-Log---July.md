@@ -16,4 +16,4 @@
 * Soldering a new board with arduino mini (4hrs)
 * Testing the new board--> both shield and screen work (0.5hr)
 ### Friday July 10, 2020
-* 
+* Added EMG sensor to circuit board + fixed loose components (1hr)
