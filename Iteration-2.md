@@ -57,6 +57,7 @@ The same algorithm used from Iteration 1 is used to find the threshold value tha
 * The new signal processing technique is used. All samples are obtained using the simpleSample function, as opposed to the first iteration where samples are directly obtained from AnalogRead. 
 
 ## Sample Analysis and Control
+The control system used for this iteration consists of a toggle switch that is triggered by values above the threshold. Whenever 2 consecutive values are detected above the threshold value, the switch is activated and the state of the hand is changed. In other words, if the hand is open, the first contraction will cause it to close and the second contraction will cause it to open back again. Both contractions must be separated by a buffer refractory time of 800ms.  
 The Arm_Sampler library also contains the tools used to judge whether the arm should be open or closed based on the obtained reading. The function evaluateSample returns an integer of either 0, 1, or 2 which correspond to the following:
 
 0 -->Stay in the previous state
