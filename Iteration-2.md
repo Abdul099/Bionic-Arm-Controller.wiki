@@ -7,6 +7,7 @@
 
 ### Parts Used:
 * Arduino Pro Mini: Used to control all other electronics in the device. Receives analog input from the emg sensor and outputs commands to the servo shield and lcd screen via i2c communication. Datasheet: https://components101.com/microcontrollers/arduino-pro-mini
+* FT231X: Provides the Arduino with serial input from a USB port connected to the laptop. Datasheet: https://www.sparkfun.com/products/13263
 * Gravity EMG Muscle Sensor: Measures the EMG signal at the patient's muscle and outputs a 10 bit ADC signal (range of 0-1023) to the analog pin A0 of the Arduino UNO. The device consists of 2 modules: The electrode module, containing 3 dry electrodes, is strapped to the user's muscle, and the signal processing module, which performs basic differential signal processing and interfaces with the analog pin. Datasheet: https://wiki.dfrobot.com/Analog_EMG_Sensor_by_OYMotion_SKU_SEN0240
 * Servo Controller (PCA 9685): 16-channel servo controller. Receives power input from the external power supply and control input from the Arduino via I2C interface. Can control up to 16 servos using PWM signals (pulse with modulation). 
 Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf
