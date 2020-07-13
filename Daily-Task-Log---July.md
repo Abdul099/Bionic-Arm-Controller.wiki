@@ -23,4 +23,4 @@
 ### Monday July 13, 2020 
 * Completed circuit diagram for iteration 2 (3hrs)
 * Further Hardware Documentation (0.5hr)
-* Documentation on signal processing (1hr)
+* Documentation on software and signal processing (3hrs)
