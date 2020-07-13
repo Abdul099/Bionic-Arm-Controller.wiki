@@ -51,6 +51,7 @@ Example of Processed Signal
 The function CalibrateDry is used mainly for this iteration. It is found in the Arm_Calibration.cpp file. 
 ### Determining the baseline
 Before starting calibration, a baseline must be established in order to proceed with sampling. The user is instructed to relax and 100 EMG samples are taken at a rate of 100Hz. The average of those 100 samples is the obtained baseline. This value is then to be verified by the checkBelow function which tests the baseline value and ensures that 30 consecutive readings resting values lie below 50. If that is not the case, then the function responsible for updating the baseline is called again and the new baseline is validated. This process repeats until a valid baseline is obtained and tested. 
+### Algorithm for Finding the Threshold Value
 
 ## Sample Analysis and Control
 
