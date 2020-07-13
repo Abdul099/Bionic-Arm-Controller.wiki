@@ -42,7 +42,16 @@ Differentiating a contraction from the resting phase visually in this noisy sign
 4. Sampling Rate: The sampling rate also has an impact on the quality of the output signal. A rate of 50Hz is found to be convenient. 
 
 Note: Frequency domain-based signal processing is not applicable to this iteration, as it requires a significant amount of memory. The Arduino total RAM memory is only 2048 Bytes, of which most are used for calibration and the LCD screen. 
+
+Example of Processed Signal
+
+
+
 ## Calibration Algorithms
+
+
+## Sample Analysis and Control
+
 
 # Testing
 ## List of Tests Conducted
