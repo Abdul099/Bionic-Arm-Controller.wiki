@@ -12,7 +12,7 @@
 Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf
 * LCD Screen (SSD 1306): 0.96" 126x64 OLED screen. Displays to the patient calibration instructions. Communicates with the Arduino via I2C interface. Datasheet: https://components101.com/oled-display-ssd1306
 * Rotational Servos (HS-65MG): 6V servo motor with 3 input pins (VCC, GND, PWM). Controlled by the servo controller. Datasheet: 
-* Power Supply: 7.4V Rechargable LiPo Battery. 
+* Power Supply: 7.4V Rechargable LiPo Battery. Datasheet: https://abra-electronics.com/batteries-holders/batteries-polymer-lithium-ion/prt-11856-polymer-lithium-ion-battery-2200mah-74v-prt-11856.html
 # Software
 ## Dependency Graph (Internal Modules)
 
