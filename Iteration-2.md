@@ -6,12 +6,12 @@
 ### Soldered Circuit Board:
 
 ### Parts Used:
-* Arduino Pro Mini: Used to control all other electronics in the device. Receives analog input from the emg sensor and outputs commands to the servo shield and lcd screen via i2c communication.
-* Myoware Muscle Sensor: Measures the EMG signal at the patient's muscle via 3 gel electrodes. Outputs a 10 bit ADC signal (range of 0-1023) to the analog pin A0 of the Arduino UNO. Datasheet: https://cdn.sparkfun.com/datasheets/Sensors/Biometric/MyowareUserManualAT-04-001.pdf
-* Servo Controller (PCA 9685): 16-channel servo controller. Receives 5V power input from the external power supply and control input from the Arduino via I2C interface. Can control up to 16 servos using PWM signals (pulse with modulation). 
+* Arduino Pro Mini: Used to control all other electronics in the device. Receives analog input from the emg sensor and outputs commands to the servo shield and lcd screen via i2c communication. Datasheet: https://components101.com/microcontrollers/arduino-pro-mini
+* Gravity EMG Muscle Sensor: Measures the EMG signal at the patient's muscle and outputs a 10 bit ADC signal (range of 0-1023) to the analog pin A0 of the Arduino UNO. The device consists of 2 modules: The electrode module, containing 3 dry electrodes, is strapped to the user's muscle, and the signal processing module, which performs basic differential signal processing and interfaces with the analog pin. Datasheet: https://wiki.dfrobot.com/Analog_EMG_Sensor_by_OYMotion_SKU_SEN0240
+* Servo Controller (PCA 9685): 16-channel servo controller. Receives power input from the external power supply and control input from the Arduino via I2C interface. Can control up to 16 servos using PWM signals (pulse with modulation). 
 Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf
 * LCD Screen (SSD 1306): 0.96" 126x64 OLED screen. Displays to the patient calibration instructions. Communicates with the Arduino via I2C interface. Datasheet: https://components101.com/oled-display-ssd1306
-* Linear Actuator (PQ-12-63-6-R): 6V servo motor with 3 input pins (VCC, GND, PWM). Controlled by the servo controller. Datasheet: https://www.actuonix.com/Actuonix-PQ12-R-micro-linear-servos-for-RC-p/pq12-r.htm
+* Rotational Servos (HS-65MG): 6V servo motor with 3 input pins (VCC, GND, PWM). Controlled by the servo controller. Datasheet: 
 * Power Supply: 7.4V Rechargable LiPo Battery. 
 # Software
 ## Dependency Graph (Internal Modules)
