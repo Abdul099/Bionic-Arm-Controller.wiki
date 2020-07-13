@@ -32,7 +32,8 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
  
 Examples of Raw Signal
 
-![image](https://user-images.githubusercontent.com/46327849/87355094-c060f000-c52d-11ea-8c97-ba119a3659a2.png)
+![image](https://user-images.githubusercontent.com/46327849/87355213-fc945080-c52d-11ea-8499-ce0cb370cee9.png)
+
 
 ## Calibration Algorithms
 
