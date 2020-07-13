@@ -58,8 +58,11 @@ The same algorithm used from Iteration 1 is used to find the threshold value tha
 
 ## Sample Analysis and Control
 The Arm_Sampler library also contains the tools used to judge whether the arm should be open or closed based on the obtained reading. The function evaluateSample returns an integer of either 0, 1, or 2 which correspond to the following:
+
 0 -->Stay in the previous state
+
 1 -->Change state (open if closed and close if open)
+
 2 --> Electrode Misplacement Error (does not change state)
 
 # Testing
