@@ -28,7 +28,8 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 ## Errors and Alerts: 
 * Electrode Misplacement Error: The dry electrode is not firmly attached to its position which results in readings that are much higher than the normal range. This error is printed to the screen and persists until the electrode position is adjusted to a valid one. 
 ## Signal Processing:
-* Unlike that of the Myoware sensor, the signal obtained from the analog reading of the Gravity EMG sensor is raw. The hardware only uses differential denoising to remove the common noise among the electrodes. Thus, the need for software-based signal processing arises. 
+* Unlike that of the Myoware sensor, the signal obtained from the analog reading of the Gravity EMG sensor is raw. The hardware only uses differential denoising to remove the common noise among the electrodes. Thus, the need for software-based signal processing arises.
+ 
 Examples of Raw Signal
 
 ![image](https://user-images.githubusercontent.com/46327849/87355094-c060f000-c52d-11ea-8c97-ba119a3659a2.png)
