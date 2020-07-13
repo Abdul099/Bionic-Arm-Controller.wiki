@@ -48,7 +48,8 @@ Example of Processed Signal
 
 
 ## Calibration Algorithms
-
+I. Determining the baseline
+Before Starting Calibration 
 
 ## Sample Analysis and Control
 
