@@ -30,11 +30,16 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 ## Signal Processing:
 * Unlike that of the Myoware sensor, the signal obtained from the analog reading of the Gravity EMG sensor is raw. The hardware only uses differential denoising to remove the common noise among the electrodes. Thus, the need for software-based signal processing arises.
  
-Examples of Raw Signal
+Example of Raw Signal
 
 ![image](https://user-images.githubusercontent.com/46327849/87355213-fc945080-c52d-11ea-8499-ce0cb370cee9.png)
 
+* Differentiating a contraction from the resting phase visually in this noisy signal is still possible. However, there must be a systematic way that the software can use to easily distinguish between both phases. Hence, a variety of techniques must be used:
+1. Establishing a zero baseline: The raw signal has a resting-phase baseline that ranges between 280 and 350 units of amplitude (1 unit = 5V/1024). During calibration, the average value of this baseline is determined. Upon each subsequent reading, the absolute value of the difference between the raw reading and the baseline is calculated to obtain a 'normalized' signal reading.
+2. Moving Average Filter: 
+3. Multiplying factor: 
 
+Note: Frequency domain-based signal processing is not applicable to this iteration, as it requires a significant amount of memory. The Arduino total RAM memory is only 2048 Bytes, of which most are used for calibration and the LCD screen. 
 ## Calibration Algorithms
 
 # Testing
