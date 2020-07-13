@@ -15,7 +15,8 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 * Power Supply: 7.4V Rechargable LiPo Battery. Datasheet: https://abra-electronics.com/batteries-holders/batteries-polymer-lithium-ion/prt-11856-polymer-lithium-ion-battery-2200mah-74v-prt-11856.html
 ### Soldering:
 The modules for this circuit are connected on a 5x7cm soldering board. Both sides of the board are utilized to place the components. 
-
+![image](https://user-images.githubusercontent.com/46327849/87361846-1daf6e00-c53b-11ea-98fe-d23670fc50ca.png)
+![image](https://user-images.githubusercontent.com/46327849/87361879-2c962080-c53b-11ea-8ada-aad3bd94d81c.png)
 # Software
 ## Dependency Graph (Internal Modules Only)
 ![image](https://user-images.githubusercontent.com/46327849/87354111-03ba5f00-c52c-11ea-9e74-ba72bfa1a638.png)
