@@ -44,7 +44,7 @@ Differentiating a contraction from the resting phase visually in this noisy sign
 Note: Frequency domain-based signal processing is not applicable to this iteration, as it requires a significant amount of memory. The Arduino total RAM memory is only 2048 Bytes, of which most are used for calibration and the LCD screen. 
 
 Example of Processed Signal
-
+![image](https://user-images.githubusercontent.com/46327849/87358464-e7222500-c533-11ea-8d54-5310f2296252.png)
 
 
 ## Calibration Algorithms
