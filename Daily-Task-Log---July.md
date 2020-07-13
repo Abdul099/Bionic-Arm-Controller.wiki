@@ -22,5 +22,5 @@
 * Debugging with software (1hr)
 ### Monday July 13, 2020 
 * Completed circuit diagram for iteration 2 (3hrs)
-* Further Hardware Documentation (0.5hr)
+* Further Hardware Documentation (1hr)
 * Documentation on software and signal processing (3hrs)
