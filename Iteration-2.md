@@ -27,7 +27,7 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 * Arm_Servo: Handles the direct control of the servos and allows other modules depending on it to call simple methods such as 'open finger' and 'close finger'
 * Arm_Demo: Uses functions from the Arm_Servo library to execute a pre-determined set of maneuvers with the arm.
 * Arm_Screen: Handles display commands to the OLED screen.
-* Arm_Sampler: Collects an EMG sample from the analog pin and outputs a close or open command. 
+* Arm_Sampler: Collects an EMG sample from the analog pin. Performs all signal analysis. Evaluates samples and outputs an open/close or error command.  
 ## Errors and Alerts: 
 * Electrode Misplacement Error: The dry electrode is not firmly attached to its position which results in readings that are much higher than the normal range. This error is printed to the screen and persists until the electrode position is adjusted to a valid one. 
 ## Signal Processing:
