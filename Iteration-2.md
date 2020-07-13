@@ -30,6 +30,7 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 ## Signal Processing:
 * Unlike that of the Myoware sensor, the signal obtained from the analog reading of the Gravity EMG sensor is raw. The hardware only uses differential denoising to remove the common noise among the electrodes. Thus, the need for software-based signal processing arises. 
 Examples of Raw Signal
+
 ![image](https://user-images.githubusercontent.com/46327849/87355094-c060f000-c52d-11ea-8c97-ba119a3659a2.png)
 
 ## Calibration Algorithms
