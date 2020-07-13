@@ -22,3 +22,4 @@
 * Debugging with software (1hr)
 ### Monday July 13, 2020 
 * Completed a circuit diagram for iteration 2 (3hrs)
+* Further Hardware Documentation (0.5hr)
