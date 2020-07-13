@@ -2,7 +2,7 @@
 ### Date Delivered: 
 # Hardware
 ## Circuit Schematic
-![image](https://user-images.githubusercontent.com/46327849/87334153-36ecf600-c50c-11ea-96f4-0806bd7e4707.png)
+![image](https://user-images.githubusercontent.com/46327849/87334246-584de200-c50c-11ea-9b03-51ae92cff4e3.png)
 ### Parts Used:
 
 # Software
