@@ -3,7 +3,6 @@
 # Hardware
 ## Circuit Schematic
 ![image](https://user-images.githubusercontent.com/46327849/87334246-584de200-c50c-11ea-9b03-51ae92cff4e3.png)
-### Soldered Circuit Board:
 
 ### Parts Used:
 * Arduino Pro Mini: Used to control all other electronics in the device. Receives analog input from the emg sensor and outputs commands to the servo shield and lcd screen via i2c communication. Datasheet: https://components101.com/microcontrollers/arduino-pro-mini
