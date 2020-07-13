@@ -18,6 +18,19 @@ Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-dri
 ## Dependency Graph (Internal Modules Only)
 ![image](https://user-images.githubusercontent.com/46327849/87354111-03ba5f00-c52c-11ea-9e74-ba72bfa1a638.png)
 ### Modules involved:
+* Bionic_Arm_Controller (main file): Controls the arm (receives EMG input and outputs signals to servo motors) by calling functions from other modules. 
+* Arm_Settings: Contains all dynamic parameters that the user can change in the code.
+* Arm_Calibration: Runs the calibration for the arm. Collects samples from both resting and active states of the muscle and determines the signal threshold needed to separate between open and closed hand states. 
+* Arm_Servo: Handles the direct control of the servos and allows other modules depending on it to call simple methods such as 'open finger' and 'close finger'
+* Arm_Demo: Uses functions from the Arm_Servo library to execute a pre-determined set of maneuvers with the arm.
+* Arm_Screen: Handles display commands to the OLED screen.
+* Arm_Sampler: Collects an EMG sample from the analog pin and outputs a close or open command. 
+### Errors and Alerts: 
+* Electrode Misplacement Error: The dry electrode is not firmly attached to its position which results in readings that are much higher than the normal range. 
+### Signal Processing:
+* Unlike that of the Myoware sensor, the signal obtained from the analog reading of the Gravity EMG sensor is raw. The hardware only uses differential denoising to remove the common noise among the electrodes. Thus, the need for software-based signal processing arises. 
+Examples of Raw Signal
+
 
 ## Calibration Algorithms
 
