@@ -23,6 +23,8 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 |Servo Motors |  Idle Not Moving | Idle Still Moving | Full Motion | Max Current Spike|  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 60-200mA (avg 150) | 200-600mA (Avg 400 mA) | 1150 mA |
+|  | |  |  |  |
+|1 x HG-65 | N/A | ~30s | 2s | 150ms |
 | Duration | N/A | ~30s | 2s | 150ms |
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of current drainage. 
 # Software
