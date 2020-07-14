@@ -19,7 +19,9 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 ![image](https://user-images.githubusercontent.com/46327849/87361879-2c962080-c53b-11ea-8ada-aad3bd94d81c.png)
 ### Current Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
-* Current Consumption Idle Closed Position: 
+|Servo Motors |  Idle Closed | Idle Open | Moving Close->Open | Moving Open ->Close |  
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Myoware Sensor  | 59.92 | Abra  | same day | https://abra-electronics.com/sensors/sensors-biometrics-en/sen0240-gravity-analog-emg-sensor-by-oymotion.html |
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of consumption. 
 # Software
 ## Dependency Graph (Internal Modules Only)
