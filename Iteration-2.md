@@ -20,9 +20,9 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 ### Current Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
 
-|Servo Motors |  Idle Closed | Idle Open | Moving Close->Open | Moving Open ->Close |  
+|Servo Motors |  Idle Not Moving | Idle Still Moving | Open | Max Current Spike|  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 20 mA | 30mA-150mA  |  | |
+| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 20 mA | 60-180mA (avg 150) |  | 1150mA |
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of consumption. 
 # Software
 ## Dependency Graph (Internal Modules Only)
