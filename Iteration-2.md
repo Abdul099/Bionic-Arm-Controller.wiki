@@ -21,12 +21,13 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 Non-Motor Components: (From Datasheets)
 |Component |  Idle | Operational |  
 | ------------- | ------------- | ------------- | 
-| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 60-200mA (avg 150) | 
-| Duration | N/A | ~20s | 
-| ------------- | ------------- | ------------- | 
-
+|Arduino Pro Mini 5V |  |  | 
+| Gravity EMG Sensor |  |  | 
+| OLED Screen |  |  | 
+| Servo Controller |  | | 
 Motor Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
+
 |Servo Motors |  Idle Not Moving | Idle Still Moving | Full Motion | Max Current Spike|  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 60-200mA (avg 150) | 200-600mA (Avg 400 mA) | 1150 mA |
