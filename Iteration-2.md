@@ -22,7 +22,7 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 
 |Servo Motors |  Idle Closed | Idle Open | Moving Close->Open | Moving Open ->Close |  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 4X PQ-12-63-6R (Iteration 1 Model) | 20 mA | 30mA-150mA  | same day | https://abra-electronics.com/sensors/sensors-biometrics-en/sen0240-gravity-analog-emg-sensor-by-oymotion.html |
+| 4X PQ-12-63-6R (Iteration 1 Model) | 20 mA | 30mA-150mA  |  | |
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of consumption. 
 # Software
 ## Dependency Graph (Internal Modules Only)
