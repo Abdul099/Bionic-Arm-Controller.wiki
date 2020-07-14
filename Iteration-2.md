@@ -23,7 +23,7 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 |Servo Motors |  Idle Not Moving | Idle Still Moving | Full Motion | Max Current Spike|  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 20 mA | 60-180mA (avg 150) | 200-600mA (Avg 300 mA) | 1150 mA |
-* It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of consumption. 
+* It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of current drainage. 
 # Software
 ## Dependency Graph (Internal Modules Only)
 ![image](https://user-images.githubusercontent.com/46327849/87354111-03ba5f00-c52c-11ea-9e74-ba72bfa1a638.png)
