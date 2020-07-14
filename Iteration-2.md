@@ -44,7 +44,7 @@ Differentiating a contraction from the resting phase visually in this noisy sign
 3. Multiplying factor: At the end, the processed signal readings are multiplied by a certain factor to make different readings more distinguishable from each other. A factor of 2 was chosen. It is worth mentioning that squaring the readings was an option that was considered; however, this method was found to require double the amount of memory, as it causes overflows in the 16 bit integers used to store the datapoints. 
 4. Sampling Rate: The sampling rate also has an impact on the quality of the output signal. A rate of 50Hz is found to be convenient. 
 
-Note: Frequency domain-based signal processing is not applicable to this iteration, as it requires a significant amount of memory. The Arduino total RAM memory is only 2048 Bytes, of which most are used for calibration and the LCD screen. 
+Note: Frequency domain-based signal processing is not applicable to this iteration, as it requires a significant amount of memory. The Arduino Pro Mini total RAM memory is only 2048 Bytes, of which most are used for calibration and the LCD screen. 
 
 Example of Processed Signal
 ![image](https://user-images.githubusercontent.com/46327849/87358647-3d8f6380-c534-11ea-8600-3583a0e50fb2.png)
