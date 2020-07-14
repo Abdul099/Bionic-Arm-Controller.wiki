@@ -18,8 +18,15 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 ![image](https://user-images.githubusercontent.com/46327849/87361846-1daf6e00-c53b-11ea-98fe-d23670fc50ca.png)
 ![image](https://user-images.githubusercontent.com/46327849/87361879-2c962080-c53b-11ea-8ada-aad3bd94d81c.png)
 ### Current Consumption
-* Using an INA 219 current sensor, the current consumed by the motors is measured. 
+Non-Motor Components: (From Datasheets)
+|Component |  Idle | Operational |  
+| ------------- | ------------- | ------------- | 
+| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 60-200mA (avg 150) | 
+| Duration | N/A | ~20s | 
+|  | |  |
 
+Motor Consumption
+* Using an INA 219 current sensor, the current consumed by the motors is measured. 
 |Servo Motors |  Idle Not Moving | Idle Still Moving | Full Motion | Max Current Spike|  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 60-200mA (avg 150) | 200-600mA (Avg 400 mA) | 1150 mA |
