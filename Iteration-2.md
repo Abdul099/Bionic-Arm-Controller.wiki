@@ -24,7 +24,7 @@ Non-Motor Components: (From Datasheets)
 |Arduino Pro Mini 5V | 3.1mA | 19.9mA | http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/#:~:text=Using%20an%20Arduino%20Pro%20Mini,%2C%20in%20power%2Ddown%20sleep. |
 | Gravity EMG Sensor | 0.5mA | 0.5 mA | Measured manually using INA219 current sensor |
 | OLED Screen | 1.5mA | 4 mA | Measured manually using INA219 current sensor |
-| Servo Controller | 2.2mA | |  |
+| Servo Controller | 2.2mA | 40mA | Datasheet: https://cdn-shop.adafruit.com/datasheets/PCA9685.pdf |
 
 Motor Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
