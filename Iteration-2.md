@@ -21,9 +21,9 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 Non-Motor Components: (From Datasheets)
 |Component |  Idle | Operational | Source of Measurement |  
 | ------------- | ------------- | ------------- | ------------- |
-|Arduino Pro Mini 5V |  |  |  |
-| Gravity EMG Sensor |  |  |  |
-| OLED Screen | 1.5 mA | 4 mA | Measured manually using INA219 sensor |
+|Arduino Pro Mini 5V | 3.14 mA | 19.9mA | http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/#:~:text=Using%20an%20Arduino%20Pro%20Mini,%2C%20in%20power%2Ddown%20sleep. |
+| Gravity EMG Sensor | 0.5 mA | 0.5 mA | Measured manually using INA219 current sensor |
+| OLED Screen | 1.5 mA | 4 mA | Measured manually using INA219 current sensor |
 | Servo Controller |  | |  |
 Motor Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
