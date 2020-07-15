@@ -1,6 +1,6 @@
 ### Date Launched: June 3, 2020
 ### Date Delivered: 
-# Hardware
+# Electronic Hardware System
 ## Circuit Schematic
 ![image](https://user-images.githubusercontent.com/46327849/87334246-584de200-c50c-11ea-9b03-51ae92cff4e3.png)
 
@@ -38,7 +38,7 @@ Motor Consumption
 |1 x HG-65 | 8mA | N/A | N/A | 950 mA (Motion consists of 3-4 peaks) |
 | Duration | N/A | N/A |N/A | 250ms |
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of current drainage. 
-# Software
+# Software System
 ## Dependency Graph (Internal Modules Only)
 ![image](https://user-images.githubusercontent.com/46327849/87354111-03ba5f00-c52c-11ea-9e74-ba72bfa1a638.png)
 ### Modules involved:
