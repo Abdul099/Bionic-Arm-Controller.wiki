@@ -27,4 +27,4 @@
 * Determined PWM parameters for HG-65 servos (0.5hr)
 ### Tuesday July 14, 2020
 * Trip to Abra (0.5hr)
-* Current Consumption Measurements for old model (1.5hrs)
+* Current Consumption Measurements for old model: Motors + Other Components (3.5hrs)
