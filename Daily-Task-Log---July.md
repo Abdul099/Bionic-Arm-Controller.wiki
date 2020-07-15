@@ -28,3 +28,4 @@
 ### Tuesday July 14, 2020
 * Trip to Abra (0.5hr)
 * Current Consumption Measurements for old model: Motors + Other Components (3.5hrs)
+* Desoldering remaining components from old nano circuit board (0.5hr)
