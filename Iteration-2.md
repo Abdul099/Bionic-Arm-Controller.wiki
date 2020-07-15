@@ -19,12 +19,12 @@ The modules for this circuit are connected on a 5x7cm soldering board. Both side
 ![image](https://user-images.githubusercontent.com/46327849/87361879-2c962080-c53b-11ea-8ada-aad3bd94d81c.png)
 ### Current Consumption
 Non-Motor Components: (From Datasheets)
-|Component |  Idle | Operational |  
-| ------------- | ------------- | ------------- | 
-|Arduino Pro Mini 5V |  |  | 
-| Gravity EMG Sensor |  |  | 
-| OLED Screen |  |  | 
-| Servo Controller |  | | 
+|Component |  Idle | Operational | Source of Measurement |  
+| ------------- | ------------- | ------------- | ------------- |
+|Arduino Pro Mini 5V |  |  |  |
+| Gravity EMG Sensor |  |  |  |
+| OLED Screen | 1.5 mA | 4 mA | Measured manually using INA219 sensor |
+| Servo Controller |  | |  |
 Motor Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
 
