@@ -37,6 +37,10 @@ Motor Consumption
 |  | |  |  |  |
 |1 x HG-65 | 8mA | N/A | N/A | 950 mA (Motion consists of 3-4 peaks) |
 | Duration | N/A | N/A |N/A | 250ms |
+|  | |  |  |  |
+| 5 x HG-65 Installed | |  |  |  |
+|Duration  | |  |  |  |
+
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of current drainage. 
 # Software System
 ## Dependency Graph (Internal Modules Only)
