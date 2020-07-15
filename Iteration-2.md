@@ -76,7 +76,7 @@ The function CalibrateDry is used mainly for this iteration. It is found in the 
 ### Determining the baseline
 Before starting calibration, a baseline must be established in order to proceed with sampling. The user is instructed to relax and 100 EMG samples are taken at a rate of 100Hz. The average of those 100 samples is the obtained baseline. This value is then to be verified by the checkBelow function which tests the baseline value and ensures that 30 consecutive readings resting values lie below 50. If that is not the case, then the function responsible for updating the baseline is called again and the new baseline is validated. This process repeats until a valid baseline is obtained and tested. 
 ### Algorithm for Finding the Threshold Value
-The same algorithm used from Iteration 1 is used to find the threshold value that sets apart the resting state from the contracting state. The only changes done are the following: 
+The same algorithm used from Iteration 1 (Advanced Calibration) is used to find the threshold value that sets apart the resting state from the contracting state. The only changes done are the following: 
 * The control system for this iteration does not require 2 threshold values (high and low). Hence, only 1 threshold value to to be determined by the algorithm. 
 * The new signal processing technique is used. All samples are obtained using the simpleSample function, as opposed to the first iteration where samples are directly obtained from AnalogRead. 
 
