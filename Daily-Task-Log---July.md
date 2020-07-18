@@ -29,3 +29,8 @@
 * Trip to Abra (0.5hr)
 * Current Consumption Measurements for old model: Motors + Other Components (3.5hrs)
 * Desoldering remaining components from old nano circuit board (0.5hr)
+### Thursday July 16, 2020
+* Fixing the thumb and index fingers of the brunel hand (6hrs)
+### Friday July 17, 2020
+* In-Person Meeting with Mario + work on fixing brunel (3hrs)
+* Code cleanup and commenting (2hrs)
