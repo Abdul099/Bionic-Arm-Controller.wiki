@@ -34,3 +34,8 @@
 ### Friday July 17, 2020
 * In-Person Meeting with Mario + work on fixing brunel (3hrs)
 * Code cleanup and commenting (2hrs)
+### Sunday July 19, 2020
+* Fine-tuned the PWM settings for individual servos (2hrs)
+### Monday July 20, 2020
+* Added a settings option to allow easy change of hands between brunel arm and iteration 2 prototype (2hrs)
+* Optimization of motor current consumption + documentation (3hrs)
