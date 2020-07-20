@@ -43,6 +43,7 @@ Motor Consumption
 
 Current Consumption Profile for Brunel Hand
 ![image](https://user-images.githubusercontent.com/46327849/87981702-ae3dff00-caa3-11ea-9063-4ec9636bc54a.png)
+Average Current Consumed When Used Actively :**402mA**
 
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of current drainage. 
 # Software System
