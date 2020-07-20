@@ -30,9 +30,10 @@ Non-Motor Components: (From Datasheets)
 Motor Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
 
-|Servo Motors |  Idle Not Moving | Idle Still Moving | Full Motion | Max Current Spike|  
+|Servo Motors |  Idle Not Moving | Only Motors Moving| Hand Moving(peak) | Max Current Spike|  
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 60-200mA (avg 150) | 200-600mA (Avg 400 mA) | 1150 mA |
+| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | Opening 1000-1200mA (avg 1100) 
+ | 200-600mA (Avg 400 mA) | 1150 mA |
 | Duration | N/A | ~20s | 2s| 150ms |
 |  | |  |  |  |
 |1 x HG-65 | 8mA | N/A | N/A | 950 mA (Motion consists of 3-4 peaks) |
