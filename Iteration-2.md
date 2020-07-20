@@ -30,17 +30,18 @@ Non-Motor Components: (From Datasheets)
 Motor Consumption
 * Using an INA 219 current sensor, the current consumed by the motors is measured. 
 
-|Servo Motors |  Idle Not Moving | Only Motors Moving| Hand Moving(peak) | Max Current Spike|  
-| ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | Opening 1000-1200mA (avg 1100) 
- | 200-600mA (Avg 400 mA) | 1150 mA |
-| Duration | N/A | ~20s | 2s| 150ms |
-|  | |  |  |  |
-|1 x HG-65 | 8mA | N/A | N/A | 950 mA (Motion consists of 3-4 peaks) |
-| Duration | N/A | N/A |N/A | 250ms |
-|  | |  |  |  |
-| 5 x HG-65 Installed | |  |  |  |
-|Duration  | |  |  |  |
+|Servo Motors |  Idle Not Moving | Only Motors Moving| Hand Moving(peak) |   
+| ------------- | ------------- | ------------- | ------------- | 
+| 4 X PQ-12-63-6R Installed (Iteration 1 Model) | 15 mA | 150-600mA (avg 400mA)
+| Opening 1000-1200mA (avg 1100)      Closing 150-300mA (avg 250mA) | 1200 mA |
+| Duration | N/A | ~5s | 1.5s| 
+|  | |  |  | 
+|1 x HG-65 | 8mA | N/A | 950 mA (Motion consists of 3-4 peaks) | 
+| Duration | N/A | N/A | 250ms |
+|  | |  |  |
+| 5 x HG-65 Installed | |  |  | 
+|Duration  | |  |  |  
+![image](https://user-images.githubusercontent.com/46327849/87981702-ae3dff00-caa3-11ea-9063-4ec9636bc54a.png)
 
 * It is important to note that only motor current consumption was measured and consumption by other modules are not taken into consideration for this measurement, as the motors are the main source of current drainage. 
 # Software System
