@@ -38,4 +38,8 @@
 * Fine-tuned the PWM settings for individual servos (2hrs)
 ### Monday July 20, 2020
 * Added a settings option to allow easy change of hands between brunel arm and iteration 2 prototype (2hrs)
-* Optimization of motor current consumption + documentation (3hrs)
+* Optimization of motor current consumption (3hrs)
+* Testing and Documentation (2hrs)
+* Meeting (1hr)
+### Tuesday July 21, 2020
+* 
