@@ -42,4 +42,12 @@
 * Testing and Documentation (2hrs)
 * Meeting (1hr)
 ### Tuesday July 21, 2020
+* Started Working on 2 channel input (5hrs)
+### Wednesday July 22, 2020
+* Completed 2 channel input sketch
+### Thursday July 23, 2020 
+* Soldered 2nd Sensor into place (2hrs)
+* Testing with 2 electrodes (2hrs)
+* Desoldered the damaged relay board (1hr)
+### Saturday July 25, 2020
 * 
