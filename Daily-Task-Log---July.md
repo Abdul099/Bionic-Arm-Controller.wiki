@@ -50,7 +50,7 @@
 * Testing with 2 electrodes (2hrs)
 * Desoldered the damaged relay board (1hr)
 ### Saturday July 25, 2020
-* 
+* Soldering new relay replacement (2hrs)
 ### Monday July 27, 2020
 * Meeting (1hr)
 ### Tuesday July 28
