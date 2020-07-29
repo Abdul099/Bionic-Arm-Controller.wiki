@@ -51,3 +51,12 @@
 * Desoldered the damaged relay board (1hr)
 ### Saturday July 25, 2020
 * 
+### Monday July 27, 2020
+* Meeting (1hr)
+### Tuesday July 28
+* Finished soldering and circuit board layout (3hrs)
+* Testing (1hr)
+### Wednesday July 29, 2020
+* Documentation for 2 channel input (2hrs)
+
+## Note: On Saturday July 25, I suffered a shoulder dislocation
