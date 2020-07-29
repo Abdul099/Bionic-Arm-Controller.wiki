@@ -100,7 +100,9 @@ The Arm_Sampler library also contains the tools used to judge whether the arm sh
 
 2 --> Electrode Misplacement Error (does not change state)
 
-The following flow chart summarizes the control scheme for single channel input control
+The following flow chart summarizes the control scheme for single channel input control:
+
+
 ![image](https://user-images.githubusercontent.com/46327849/88839710-6b69de80-d1a9-11ea-9c86-17881c996216.png)
 
 ### 2 Channel Input
@@ -116,7 +118,9 @@ The function evaluateSample2Electrodes handles control for the 2 channel input o
 
 3 --> Perform special movement
 
-The following flow chart summarizes the control scheme for 2 channel input control
+The following flow chart summarizes the control scheme for 2 channel input control:
+
+
 ![image](https://user-images.githubusercontent.com/46327849/88841233-a53be480-d1ab-11ea-9747-76b570c7b9c6.png)
 
 # Testing
