@@ -2,7 +2,7 @@
 ### Date Delivered: 
 # Electronic Hardware System
 ## Circuit Schematic
-![image](https://user-images.githubusercontent.com/46327849/87334246-584de200-c50c-11ea-9b03-51ae92cff4e3.png)
+![image](https://user-images.githubusercontent.com/46327849/88864971-8aca3100-d1d4-11ea-8b2e-21e0b98a0e10.png)
 
 ### Parts Used:
 * Arduino Pro Mini: Used to control all other electronics in the device. Receives analog input from the emg sensor and outputs commands to the servo shield and lcd screen via i2c communication. Datasheet: https://components101.com/microcontrollers/arduino-pro-mini
