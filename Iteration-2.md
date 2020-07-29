@@ -121,7 +121,7 @@ The function evaluateSample2Electrodes handles control for the 2 channel input o
 The following flow chart summarizes the control scheme for 2 channel input control:
 
 
-![image](https://user-images.githubusercontent.com/46327849/88841233-a53be480-d1ab-11ea-9747-76b570c7b9c6.png)
+![image](https://user-images.githubusercontent.com/46327849/88865410-ce716a80-d1d5-11ea-95d3-fc7e5b8cd4f4.png)
 
 # Testing
 ## List of Tests Conducted
