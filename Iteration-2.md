@@ -100,6 +100,8 @@ The Arm_Sampler library also contains the tools used to judge whether the arm sh
 
 2 --> Electrode Misplacement Error (does not change state)
 
+![image](https://user-images.githubusercontent.com/46327849/88839710-6b69de80-d1a9-11ea-9c86-17881c996216.png)
+
 ### 2 Channel Input
 The arm sampler first processes the incoming signal from each channel separately. Upon obtaining the 2 datapoints, the signal from the first (main) channel is evaluated. If a peak is detected, then the hand will immediately be ordered to the open position if closed, and to the close position if in any other position. This is similar to what occurs in 1-channel input control.
 If no peak is detected from the first channel, then the device 'listens' to the processed input from the second channel. If a peak is detected from the second channel, then a 3rd 'special' position is performed by the hand. If no peak is detected from either channel, the hand remains in its previous state.
