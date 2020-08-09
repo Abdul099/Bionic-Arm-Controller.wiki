@@ -87,7 +87,8 @@ Before starting calibration, a baseline must be established in order to proceed 
 The same algorithm used from Iteration 1 (Advanced Calibration) is used to find the threshold value that sets apart the resting state from the contracting state. The only changes done are the following: 
 * The control system for this iteration does not require 2 threshold values (high and low). Hence, only 1 threshold value to to be determined by the algorithm. 
 * The new signal processing technique is used. All samples are obtained using the simpleSample function, as opposed to the first iteration where samples are directly obtained from AnalogRead. 
-
+### Skip Calibration option
+Because the full calibration process takes over 1 minute, the user has the option of skipping most of it. This option limits calibration to only establishing the baseline for each channel and assumes a default threshold of 12. With this option calibration would take around 3 seconds for 1 channel and 6 seconds for 2 channels.
 ## Sample Analysis and Control
 The user is allowed to pre-select the number of EMG channels used to control the arm (1 or 2) by modifying the Arm_Settings.h file.
 ### 1 Channel Input
@@ -128,12 +129,13 @@ The following flow chart summarizes the control scheme for 2 channel input contr
 Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the Flexor Carpi Ulnaris muscle.
 | Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
-| Resting Hand False Positives |    0   |   |  |
+| Resting Hand False Positives |    0   | 0  |  |
 | Moving Elbow False Positives |   0 |   |  |
-| Tapping Hand False Positives |    1  |   |  |
-| 10 Contractions | /10 |  /10 | /10 |
-| 10 Contractions with hold | /10 | /10  | /10 |
-| Glass Cup Test (small glass)| 10/10|  /10 | /10 |
+| Tapping Hand False Positives |    1  |   2 |  |
+| 10 Contractions | 10/10 |  10/10 | /10 |
+| 10 Special Movement | 10/10 | 10 /10 | /10 |
+| 10 Contractions with hold | 10/10 | 10/10  | /10 |
+| Glass Cup Test (small glass)| 10/10|  10/10 | /10 |
 | Glass Cup Test (large glass)| 0/10|  /10 | /10 |
 | Apple Test | 5/10 | /10 | /10 |
 
