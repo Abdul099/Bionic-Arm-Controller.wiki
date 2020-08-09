@@ -126,17 +126,19 @@ The following flow chart summarizes the control scheme for 2 channel input contr
 
 # Testing
 ## Test outcomes
-Testing was done on 3 usage cycles (calibrate-operate-reset). The primary electrode was placed on the biceps muscle whereas the secondary electrode was placed on the Flexor Carpi Ulnaris muscle.
+Testing was done on 3 usage cycles (calibrate-operate-reset). The primary electrode was placed on the biceps muscle whereas the secondary electrode was placed on the Brachio Radialis muscle.
 | Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
-| Resting Hand False Positives |    0   | 0  |  |
-| Moving Elbow False Positives |   0 |   0|  |
-| Tapping Hand False Positives |    1  |   2 |  |
-| 10 Contractions | 10/10 |  10/10 | /10 |
-| 10 Special Movement | 10/10 | 10 /10 | /10 |
-| 10 Contractions with hold | 10/10 | 10/10  | /10 |
-| Glass Cup Test (small glass)| 10/10|  10/10 | /10 |
-| Glass Cup Test (large glass)| 0/10|  /10 | /10 |
-| Apple Test | 5/10 | 6/10 | /10 |
+| Resting Hand False Positives |    0   | 0  | 0 |
+| Moving Elbow False Positives |   0 |   0|  0|
+| Tapping Hand False Positives |    1  |   2 |1  |
+| 10 Contractions | 10/10 |  10/10 | 10/10 |
+| 10 Special Movement | 10/10 | 10 /10 | 10/10 |
+| 10 Contractions with hold | 10/10 | 10/10  | 10/10 |
+| Glass Cup Test (small glass)| 10/10|  10/10 | 10/10 |
+| Glass Cup Test (large glass)| 0/10|  0/10 | 0/10 |
+| Apple Test | 5/10 | 6/10 | 8/10 |
 
 # Final Evaluation and Design Limitations
+### Motor Heating
+### Grip and Surface Friction
