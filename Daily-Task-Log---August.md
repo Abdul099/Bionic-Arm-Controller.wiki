@@ -5,4 +5,4 @@
 ### Saturday August 8, 2020
 * Finished fine-tuning new hand PWM parameters (2hrs)
 * Started Testing (4hrs)
-*Cleaning up some bugs (1hr)
+* Cleaning up some bugs (1hr)
