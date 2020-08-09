@@ -130,13 +130,13 @@ Testing was done on 3 usage cycles (calibrate-operate-reset). The primary electr
 | Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
 | Resting Hand False Positives |    0   | 0  |  |
-| Moving Elbow False Positives |   0 |   |  |
+| Moving Elbow False Positives |   0 |   0|  |
 | Tapping Hand False Positives |    1  |   2 |  |
 | 10 Contractions | 10/10 |  10/10 | /10 |
 | 10 Special Movement | 10/10 | 10 /10 | /10 |
 | 10 Contractions with hold | 10/10 | 10/10  | /10 |
 | Glass Cup Test (small glass)| 10/10|  10/10 | /10 |
 | Glass Cup Test (large glass)| 0/10|  /10 | /10 |
-| Apple Test | 5/10 | /10 | /10 |
+| Apple Test | 5/10 | 6/10 | /10 |
 
 # Final Evaluation and Design Limitations
