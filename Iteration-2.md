@@ -126,7 +126,7 @@ The following flow chart summarizes the control scheme for 2 channel input contr
 
 # Testing
 ## Test outcomes
-Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the Flexor Carpi Ulnaris muscle.
+Testing was done on 3 usage cycles (calibrate-operate-reset). The primary electrode was placed on the biceps muscle whereas the secondary electrode was placed on the Flexor Carpi Ulnaris muscle.
 | Test | Round 1 | Round 2| Round 3 |
 | ------------- | ------------- | ------------- | ------------- | 
 | Resting Hand False Positives |    0   | 0  |  |
