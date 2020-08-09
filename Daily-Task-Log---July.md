@@ -58,5 +58,7 @@
 * Testing (1hr)
 ### Wednesday July 29, 2020
 * Documentation for 2 channel input (2hrs)
+### Thursday July 30, 2020
+* Started research on Android app and Bluetooth communication (3hrs)
 
 ## Note: On Saturday July 25, I suffered a shoulder dislocation
