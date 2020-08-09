@@ -124,7 +124,16 @@ The following flow chart summarizes the control scheme for 2 channel input contr
 ![image](https://user-images.githubusercontent.com/46327849/88865410-ce716a80-d1d5-11ea-95d3-fc7e5b8cd4f4.png)
 
 # Testing
-## List of Tests Conducted
-
+## Test outcomes
+Testing was done on 3 usage cycles (calibrate-operate-reset). The electrode was placed on the Flexor Carpi Ulnaris muscle.
+| Test | Round 1 | Round 2| Round 3 |
+| ------------- | ------------- | ------------- | ------------- | 
+| Resting Hand False Positives |      |   |  |
+| Moving Elbow False Positives |    |   |  |
+| Tapping Hand False Positives |      |   |  |
+| 10 Contractions | /10 |  /10 | /10 |
+| 10 Contractions with hold | /10 | /10  | /10 |
+| Glass Cup Test | /10 |  /10 | /10 |
+| Apple Test | /10 | /10 | /10 |
 
 # Final Evaluation and Design Limitations
