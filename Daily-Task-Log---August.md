@@ -1,3 +1,6 @@
+### Monday August 3, 2020
+* More research on Android (3hrs)
+* Meeting(1hr)
 ### Friday August 7, 2020
 * Trip to abra (0.5hr)
 * Basic Bluetooth-Uno interfacing (3hrs)
@@ -6,3 +9,7 @@
 * Finished fine-tuning new hand PWM parameters (2hrs)
 * Started Testing (4hrs)
 * Cleaning up some bugs (1hr)
+### Sunday August 9, 2020
+* Wrote an LED controller android app (4hrs)
+### Monday August 10, 2020
+* 
