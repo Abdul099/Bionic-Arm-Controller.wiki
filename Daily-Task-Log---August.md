@@ -12,9 +12,18 @@
 ### Sunday August 9, 2020
 * Wrote an LED controller android app (4hrs)
 ### Monday August 10, 2020
-* 
+* Finalized LED controller app (1hr)
 ### Tuesday August 11, 2020
-
+* Started work on Android app (3hrs)
 ### Wednesday August 12, 2020
 * Work on Android App - Finished basic UI for special position selection (1hr)
 * Work session with mario (6hrs)
+### Thursday August 13, 2020
+* Work on Android App (1hr)
+## Monday August 17, 2020
+* General debugging on software (2hrs)
+### Tuesday August 18, 2020
+* Work Session with Mario (4hrs)
+* Preliminary testing (2hrs)
+### Wednesday August 19, 2020
+* 
