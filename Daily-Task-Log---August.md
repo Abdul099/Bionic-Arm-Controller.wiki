@@ -26,4 +26,13 @@
 * Work Session with Mario (4hrs)
 * Preliminary testing (2hrs)
 ### Wednesday August 19, 2020
+* Integrated new special positions for fine grip (3hrs)
+### Thursday August 20, 2020
+* Tested the new fine grips (3hrs)
+### Saturday August 22, 2020
+* Troubleshooting with EMG sensor + software debugging (4hrs)
+### Monday August 24, 2020
+* Work session with Mario + Testing (6hrs)
+### Tuesday August 25, 2020
+* Documentation (1hr)
 * 
