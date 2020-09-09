@@ -1,5 +1,5 @@
 ### Date Launched: June 3, 2020
-### Date Delivered: 
+### Date Delivered: September 1, 2020
 # Electronic Hardware System
 ## Circuit Schematic
 ![image](https://user-images.githubusercontent.com/46327849/88864971-8aca3100-d1d4-11ea-8b2e-21e0b98a0e10.png)
