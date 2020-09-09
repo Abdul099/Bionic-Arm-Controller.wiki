@@ -6,6 +6,6 @@ This wiki document contains all the documentation related to Abdullatif's work o
 ## Page Links:
 * Daily Log Book: https://github.com/Abdul099/Bionic-Arm-Controller/wiki/Daily-Work-Log-May
 * Iteration 1: https://github.com/Abdul099/Bionic-Arm-Controller/wiki/Iteration-1
-* Items to order: https://github.com/Abdul099/Bionic-Arm-Controller/wiki/Items-to-Order
+* Iteration 2: https://github.com/Abdul099/Bionic-Arm-Controller/wiki/Iteration-2
 
 
