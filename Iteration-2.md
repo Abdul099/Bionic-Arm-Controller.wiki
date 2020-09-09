@@ -152,6 +152,8 @@ Testing with Rubber Skin
 | Glass Cup Test (large glass)| 9/10|  10/10 | 10/10 |
 | Apple Test | 10/10 | 10/10 | 10/10 |
 ## Formal Testing
+### Jebsen Test
+### Box and Block Test
 # Final Evaluation and Design Limitations
 ### Motor Heating
 ### Grip and Surface Friction
